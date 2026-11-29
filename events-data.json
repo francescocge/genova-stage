@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 74,
-   "data": "2026-11-28"
+   "data": "2026-11-29"
   },
   "nazionale": {
    "ok": true,
    "n": 93,
-   "data": "2026-11-28"
+   "data": "2026-11-29"
   },
   "carlofelice": {
    "ok": true,
    "n": 21,
-   "data": "2026-11-28"
+   "data": "2026-11-29"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-11-28"
+   "data": "2026-11-29"
   }
  },
  "cinema": {
@@ -94,23 +94,6 @@
       ]
      },
      {
-      "n": "Cinema Albatros",
-      "o": [
-       {
-        "h": "15:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11221_hexe-il-regno-delle"
-       },
-       {
-        "h": "20:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11221_hexe-il-regno-delle"
-       }
-      ]
-     },
-     {
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
@@ -130,6 +113,23 @@
         "l": "IT",
         "f": "",
         "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/59820"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Albatros",
+      "o": [
+       {
+        "h": "15:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11221_hexe-il-regno-delle"
+       },
+       {
+        "h": "20:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11221_hexe-il-regno-delle"
        }
       ]
      },
@@ -268,52 +268,6 @@
     "x": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo ",
     "c": [
      {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "15:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "16:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "19:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "21:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "16:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/59812"
-       },
-       {
-        "h": "19:35",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/59823"
-       }
-      ]
-     },
-     {
       "n": "Cinema America",
       "o": [
        {
@@ -343,6 +297,35 @@
       ]
      },
      {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "15:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "16:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "19:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "21:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
       "n": "Cinema Albatros",
       "o": [
        {
@@ -362,6 +345,23 @@
         "l": "IT",
         "f": "",
         "u": "https://ticket.cinebot.it/albatros/titolo/11218_la-notte-delle-frago"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "16:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/59812"
+       },
+       {
+        "h": "19:35",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/59823"
        }
       ]
      }
@@ -500,6 +500,73 @@
     ]
    },
    {
+    "t": "Se domani non torno",
+    "g": [
+     "Dramma"
+    ],
+    "d": 106,
+    "p": "locandine-cinema/se-domani-non-torno.jpg",
+    "x": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un pa",
+    "c": [
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "11:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "13:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "14:05",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003580/59811"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Sivori",
+      "o": [
+       {
+        "h": "17:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://sivori.ccgenova.18tickets.it/film/98315/87896fa5-a9e6-4b00-9688-87e39893aea4#theater-init"
+       },
+       {
+        "h": "20:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://sivori.ccgenova.18tickets.it/film/98315/b164e820-072f-4b71-ab7e-19e1ccd71ba3#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "Nuovo Cinema Palmaro",
+      "o": [
+       {
+        "h": "18:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/palmaro/titolo/569_se-domani-non-torno"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "t": "Lorenzo - L’incredibile avventura di Jovanotti",
     "g": [
      "Documentario",
@@ -547,12 +614,6 @@
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
-        "h": "00:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003848/59810"
-       },
-       {
         "h": "21:00",
         "l": "IT",
         "f": "",
@@ -563,56 +624,29 @@
     ]
    },
    {
-    "t": "Se domani non torno",
+    "t": "Ti presento i Fotter",
     "g": [
-     "Dramma"
+     "Commedia",
+     "Romance"
     ],
-    "d": 106,
-    "p": "locandine-cinema/se-domani-non-torno.jpg",
-    "x": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un pa",
+    "d": 105,
+    "p": "locandine-cinema/ti-presento-i-fotter.jpg",
+    "x": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
     "c": [
      {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
-        "h": "11:20",
+        "h": "18:30",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "13:20",
+        "h": "21:50",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Sivori",
-      "o": [
-       {
-        "h": "17:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://sivori.ccgenova.18tickets.it/film/98315/87896fa5-a9e6-4b00-9688-87e39893aea4#theater-init"
-       },
-       {
-        "h": "20:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://sivori.ccgenova.18tickets.it/film/98315/b164e820-072f-4b71-ab7e-19e1ccd71ba3#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "Nuovo Cinema Palmaro",
-      "o": [
-       {
-        "h": "18:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/palmaro/titolo/569_se-domani-non-torno"
        }
       ]
      },
@@ -620,10 +654,22 @@
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
-        "h": "14:05",
+        "h": "19:10",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003580/59811"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003596/59813"
+       },
+       {
+        "h": "21:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003596/59764"
+       },
+       {
+        "h": "23:05",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003596/59857"
        }
       ]
      }
@@ -677,123 +723,6 @@
         "l": "VOS",
         "f": "",
         "u": "https://corallo.ccgenova.18tickets.it/film/98415/c0db6ea8-4c6f-4f88-b4b8-9222f09456c8#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "00:25",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003652/59807"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Ti presento i Fotter",
-    "g": [
-     "Commedia",
-     "Romance"
-    ],
-    "d": 105,
-    "p": "locandine-cinema/ti-presento-i-fotter.jpg",
-    "x": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
-    "c": [
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "19:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003596/59813"
-       },
-       {
-        "h": "21:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003596/59764"
-       },
-       {
-        "h": "23:05",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003596/59857"
-       }
-      ]
-     },
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "21:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Il gatto col cappello",
-    "g": [
-     "Animazione",
-     "Commedia",
-     "Avventura",
-     "Fantasy",
-     "Famiglia"
-    ],
-    "d": 91,
-    "p": "locandine-cinema/il-gatto-col-cappello.jpg",
-    "x": "Scopri Il Gatto col Cappello come non l’hai mai visto prima! Dal meraviglioso e stravagante mondo di Dr. Seuss, Il Gatto col Cappello arriva per la prima volta sul grande schermo da protagonista di un film d’animazione: un’avventura epica, ",
-    "c": [
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "10:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "14:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "13:25",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003165/59818"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Sivori",
-      "o": [
-       {
-        "h": "15:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://sivori.ccgenova.18tickets.it/film/98183/3b1527fd-dbfe-4905-b4fd-21844d06675f#theater-init"
        }
       ]
      }
@@ -913,6 +842,54 @@
     ]
    },
    {
+    "t": "Il gatto col cappello",
+    "g": [
+     "Animazione",
+     "Commedia",
+     "Avventura",
+     "Fantasy",
+     "Famiglia"
+    ],
+    "d": 91,
+    "p": "locandine-cinema/il-gatto-col-cappello.jpg",
+    "x": "Scopri Il Gatto col Cappello come non l’hai mai visto prima! Dal meraviglioso e stravagante mondo di Dr. Seuss, Il Gatto col Cappello arriva per la prima volta sul grande schermo da protagonista di un film d’animazione: un’avventura epica, ",
+    "c": [
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "13:25",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003165/59818"
+       }
+      ]
+     },
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "14:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Sivori",
+      "o": [
+       {
+        "h": "15:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://sivori.ccgenova.18tickets.it/film/98183/3b1527fd-dbfe-4905-b4fd-21844d06675f#theater-init"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "t": "Le avventure di Cliff Booth",
     "g": [
      "Dramma",
@@ -1009,34 +986,6 @@
     ]
    },
    {
-    "t": "You Can See Everything",
-    "g": [
-     "Documentario"
-    ],
-    "d": 174,
-    "p": "locandine-cinema/you-can-see-everything.jpg",
-    "x": "",
-    "c": [
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "21:20",
-        "l": "VOS",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "22:20",
-        "l": "VOS",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     }
-    ]
-   },
-   {
     "t": "Alice nel Paese dei Coloni",
     "g": [],
     "d": 0,
@@ -1071,30 +1020,6 @@
         "l": "IT",
         "f": "",
         "u": "https://www.liveticket.it/evento.aspx?Id=717334&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcineclubnickelodeon"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Clayface",
-    "g": [
-     "Horror",
-     "Thriller",
-     "Fantascienza"
-    ],
-    "d": 108,
-    "p": "locandine-cinema/clayface.jpg",
-    "x": "La terrificante discesa di un uomo, da astro nascente di Hollywood a mostro assetato di vendetta, in una storia che esplora la perdita di identità e umanità, l’amore corrosivo e il lato oscuro dell’ambizione scientifica.",
-    "c": [
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "00:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      }
@@ -1140,7 +1065,7 @@
         "h": "16:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.liveticket.it/evento.aspx?Id=717327"
+        "u": "https://www.liveticket.it/evento.aspx?Id=717327&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcineclubnickelodeon"
        }
       ]
      }
@@ -1586,6 +1511,28 @@
       ]
      }
     ]
+   },
+   {
+    "t": "You Can See Everything",
+    "g": [
+     "Documentario"
+    ],
+    "d": 174,
+    "p": "locandine-cinema/you-can-see-everything.jpg",
+    "x": "",
+    "c": [
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "18:00",
+        "l": "VOS",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     }
+    ]
    }
   ]
  },
@@ -1617,20 +1564,6 @@
    "d": "21 Novembre - 20 Dicembre 2026",
    "src": "nazionale",
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/733.jpg?NC=288385"
-  },
-  {
-   "a": "Crave",
-   "t": "Sala Mercato",
-   "v": "Teatro Nazionale di Genova",
-   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/crave.htm",
-   "s": "2026-11-26",
-   "e": "2026-11-26",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "26 Novembre 2026",
-   "src": "nazionale",
-   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/619.jpg?NC=253084"
   },
   {
    "a": "L&#039;occhio del lupo - uno spettacolo da tavolo di e con Daniel Pennac e Massimiliano Barbini",
@@ -1913,6 +1846,20 @@
    "img": ""
   },
   {
+   "a": "Silent Flex",
+   "t": "",
+   "v": "Teatro della Tosse",
+   "u": "https://teatrodellatosse.it/eventi/silent-flex.htm",
+   "s": "2026-12-05",
+   "e": "2026-12-05",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "5 Dicembre 2026",
+   "src": "tosse",
+   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/423.jpg?NC=1791987310"
+  },
+  {
    "a": "Solitarium",
    "t": "Teatro Gustavo Modena",
    "v": "Teatro Nazionale di Genova",
@@ -1925,6 +1872,20 @@
    "d": "5 Dicembre 2026",
    "src": "nazionale",
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/698.jpg?NC=154394"
+  },
+  {
+   "a": "Famiglia Don Chisciotte",
+   "t": "",
+   "v": "Teatro della Tosse",
+   "u": "https://teatrodellatosse.it/eventi/famiglia-don-chisciotte.htm",
+   "s": "2026-12-06",
+   "e": "2026-12-06",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "6 Dicembre 2026",
+   "src": "tosse",
+   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/330.jpg?NC=1789027710"
   },
   {
    "a": "Soweto Gospel Choir",
@@ -1953,6 +1914,20 @@
    "d": "10 Dicembre 2026",
    "src": "politeama",
    "img": ""
+  },
+  {
+   "a": "La ultima vez (cena clandestina)",
+   "t": "",
+   "v": "Teatro della Tosse",
+   "u": "https://teatrodellatosse.it/eventi/la-ultima-vez-cena-clandestina.htm",
+   "s": "2026-12-10",
+   "e": "2026-12-13",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "10 - 13 Dicembre 2026",
+   "src": "tosse",
+   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/366.jpg?NC=1785157700"
   },
   {
    "a": "Fire of Georgia",
