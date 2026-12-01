@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 74,
-   "data": "2026-11-30"
+   "data": "2026-12-01"
   },
   "nazionale": {
    "ok": true,
    "n": 93,
-   "data": "2026-11-30"
+   "data": "2026-12-01"
   },
   "carlofelice": {
    "ok": true,
    "n": 21,
-   "data": "2026-11-30"
+   "data": "2026-12-01"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-11-30"
+   "data": "2026-12-01"
   }
  },
  "cinema": {
@@ -41,29 +41,6 @@
     "x": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
     "c": [
      {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "14:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/59767"
-       },
-       {
-        "h": "16:55",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/59768"
-       },
-       {
-        "h": "18:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/59849"
-       }
-      ]
-     },
-     {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
@@ -74,6 +51,12 @@
        },
        {
         "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "16:40",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
@@ -99,13 +82,25 @@
       ]
      },
      {
-      "n": "Cinema Albatros",
+      "n": "The Space Cinema Porto Antico",
       "o": [
        {
-        "h": "17:45",
+        "h": "14:10",
         "l": "IT",
         "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11221_hexe-il-regno-delle"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/59767"
+       },
+       {
+        "h": "16:55",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/59768"
+       },
+       {
+        "h": "18:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/59849"
        }
       ]
      },
@@ -125,6 +120,114 @@
         "u": "https://odeon.ccgenova.18tickets.it/film/104222/c4cd73bc-5591-4262-bda0-d6e64bd881c5#theater-init"
        }
       ]
+     },
+     {
+      "n": "Cinema Albatros",
+      "o": [
+       {
+        "h": "17:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11221_hexe-il-regno-delle"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "La notte delle fragole",
+    "g": [
+     "Commedia"
+    ],
+    "d": 91,
+    "p": "locandine-cinema/la-notte-delle-fragole.jpg",
+    "x": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo ",
+    "c": [
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "16:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "19:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "21:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Albatros",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11218_la-notte-delle-frago"
+       },
+       {
+        "h": "19:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11218_la-notte-delle-frago"
+       },
+       {
+        "h": "21:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11218_la-notte-delle-frago"
+       }
+      ]
+     },
+     {
+      "n": "Cinema America",
+      "o": [
+       {
+        "h": "16:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://america.ccgenova.18tickets.it/film/104156/e310f2d0-2069-4b8c-9831-8c218724a6cf#theater-init"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://america.ccgenova.18tickets.it/film/104156/0c050a3e-9b3c-4f44-ad84-b75e78d0ba56#theater-init"
+       },
+       {
+        "h": "21:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://america.ccgenova.18tickets.it/film/104156/730f2238-f013-449d-a157-989e53bcf830#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "15:35",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/59850"
+       },
+       {
+        "h": "19:35",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/59846"
+       }
+      ]
      }
     ]
    },
@@ -140,25 +243,19 @@
     "x": "",
     "c": [
      {
-      "n": "The Space Cinema Porto Antico",
+      "n": "Cinema Odeon",
       "o": [
        {
-        "h": "14:50",
+        "h": "18:30",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003465/59848"
+        "u": "https://odeon.ccgenova.18tickets.it/film/102044/64b64a5e-e611-4b8b-8b15-0d8d9ee69bcb#theater-init"
        },
        {
-        "h": "18:00",
+        "h": "21:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003465/59851"
-       },
-       {
-        "h": "21:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003465/59852"
+        "u": "https://odeon.ccgenova.18tickets.it/film/102044/100edadc-24bf-4ac0-b164-e71379d5bbd2#theater-init"
        }
       ]
      },
@@ -198,104 +295,25 @@
       ]
      },
      {
-      "n": "Cinema Odeon",
-      "o": [
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/102044/64b64a5e-e611-4b8b-8b15-0d8d9ee69bcb#theater-init"
-       },
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/102044/100edadc-24bf-4ac0-b164-e71379d5bbd2#theater-init"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "La notte delle fragole",
-    "g": [
-     "Commedia"
-    ],
-    "d": 91,
-    "p": "locandine-cinema/la-notte-delle-fragole.jpg",
-    "x": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo ",
-    "c": [
-     {
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
-        "h": "15:35",
+        "h": "14:50",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/59850"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003465/59848"
        },
        {
-        "h": "19:35",
+        "h": "18:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/59846"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Albatros",
-      "o": [
-       {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11218_la-notte-delle-frago"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003465/59851"
        },
        {
-        "h": "19:30",
+        "h": "21:30",
         "l": "IT",
         "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11218_la-notte-delle-frago"
-       },
-       {
-        "h": "21:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11218_la-notte-delle-frago"
-       }
-      ]
-     },
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "16:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
-      "n": "Cinema America",
-      "o": [
-       {
-        "h": "16:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://america.ccgenova.18tickets.it/film/104156/e310f2d0-2069-4b8c-9831-8c218724a6cf#theater-init"
-       },
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://america.ccgenova.18tickets.it/film/104156/0c050a3e-9b3c-4f44-ad84-b75e78d0ba56#theater-init"
-       },
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://america.ccgenova.18tickets.it/film/104156/730f2238-f013-449d-a157-989e53bcf830#theater-init"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003465/59852"
        }
       ]
      }
@@ -335,23 +353,6 @@
       ]
      },
      {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "18:55",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003866/59855"
-       },
-       {
-        "h": "22:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003866/59847"
-       }
-      ]
-     },
-     {
       "n": "Cinema Odeon",
       "o": [
        {
@@ -367,6 +368,23 @@
         "u": "https://odeon.ccgenova.18tickets.it/film/99998/cd5c90d1-bdde-452e-a52a-7c74f88b8b69#theater-init"
        }
       ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "18:55",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003866/59855"
+       },
+       {
+        "h": "22:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003866/59847"
+       }
+      ]
      }
     ]
    },
@@ -379,6 +397,23 @@
     "p": "locandine-cinema/e-andata-cosi.jpg",
     "x": "Cecilia (Valentina Lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. Per fronteggiare un’improvvisa situazione di crisi chiede aiuto agli uomini della sua vita: Christophe (Valerio Mastandrea), i",
     "c": [
+     {
+      "n": "Cinema City",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://city.ccgenova.18tickets.it/film/104189/c2f21116-a892-4808-bc4d-2d17c7ed1ef9#theater-init"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://city.ccgenova.18tickets.it/film/104189/bfd98a07-614b-45f4-b412-f3145f2ed3b0#theater-init"
+       }
+      ]
+     },
      {
       "n": "Cinema Albatros",
       "o": [
@@ -399,23 +434,6 @@
         "l": "IT",
         "f": "",
         "u": "https://ticket.cinebot.it/albatros/titolo/11215_e-andata-cosi"
-       }
-      ]
-     },
-     {
-      "n": "Cinema City",
-      "o": [
-       {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://city.ccgenova.18tickets.it/film/104189/c2f21116-a892-4808-bc4d-2d17c7ed1ef9#theater-init"
-       },
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://city.ccgenova.18tickets.it/film/104189/bfd98a07-614b-45f4-b412-f3145f2ed3b0#theater-init"
        }
       ]
      }
@@ -779,17 +797,6 @@
     "x": "Mustang è un racconto intimo e inedito che nasce dal primo viaggio compiuto nel 2003 insieme a Pietro Taricone nella remota regione del Mustang e racconta oltre vent'anni di vita. Una promessa ai confini del mondo che attraversa il tempo e ",
     "c": [
      {
-      "n": "Filmclub",
-      "o": [
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://carignano.ccgenova.18tickets.it/film/102572/3fc69727-6fbb-45b4-92d1-393507123f4c#theater-init"
-       }
-      ]
-     },
-     {
       "n": "Cinema Sivori",
       "o": [
        {
@@ -797,6 +804,17 @@
         "l": "IT",
         "f": "",
         "u": "https://sivori.ccgenova.18tickets.it/film/102572/43891ee5-b9b3-47d6-8bf0-f3858154b3ab#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "Filmclub",
+      "o": [
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://carignano.ccgenova.18tickets.it/film/102572/3fc69727-6fbb-45b4-92d1-393507123f4c#theater-init"
        }
       ]
      }
@@ -974,7 +992,7 @@
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
-        "h": "22:50",
+        "h": "22:45",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
@@ -1054,6 +1072,29 @@
     ]
    },
    {
+    "t": "Lievete da Annanze 'O Sole",
+    "g": [
+     "Documentario",
+     "Musica"
+    ],
+    "d": 62,
+    "p": "locandine-cinema/lievete-da-annanze-o-sole.jpg",
+    "x": "",
+    "c": [
+     {
+      "n": "Club Amici del Cinema",
+      "o": [
+       {
+        "h": "20:30",
+        "l": "IT",
+        "f": "",
+        "u": "http://www.clubamicidelcinema.it/"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "t": "Look Back",
     "g": [
      "Dramma"
@@ -1070,6 +1111,26 @@
         "l": "IT",
         "f": "",
         "u": "https://ariston.ccgenova.18tickets.it/film/99933/7c05360e-0c39-4576-bf78-911af2a7b38d#theater-init"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Missing Film Festival - Ovest.doc",
+    "g": [],
+    "d": 0,
+    "p": "",
+    "x": "",
+    "c": [
+     {
+      "n": "Club Amici del Cinema",
+      "o": [
+       {
+        "h": "19:30",
+        "l": "IT",
+        "f": "",
+        "u": "http://www.clubamicidelcinema.it/"
        }
       ]
      }
@@ -1161,62 +1222,6 @@
    "d": "27 - 29 Novembre 2026",
    "src": "politeama",
    "img": ""
-  },
-  {
-   "a": "Storia di carta e di fango - al Teatro del Ponente",
-   "t": "",
-   "v": "Teatro della Tosse",
-   "u": "https://teatrodellatosse.it/eventi/storia-di-carta-e-di-fango.htm",
-   "s": "2026-11-27",
-   "e": "2026-11-28",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "27 - 28 Novembre 2026",
-   "src": "tosse",
-   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/352.jpg?NC=1788778263"
-  },
-  {
-   "a": "Margherita Hack",
-   "t": "Una donna piena di cielo",
-   "v": "Teatro Govi",
-   "u": "https://www.teatro.it/spettacoli/genova/govi/biglietti",
-   "s": "2026-11-28",
-   "e": "2026-11-28",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "28 Novembre 2026",
-   "src": "manuale",
-   "img": ""
-  },
-  {
-   "a": "Mario Venuti &amp; Tony Canto - Mai come ieri tour",
-   "t": "",
-   "v": "Teatro della Tosse",
-   "u": "https://teatrodellatosse.it/eventi/mario-venuti-tony-canto.htm",
-   "s": "2026-11-28",
-   "e": "2026-11-28",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "28 Novembre 2026",
-   "src": "tosse",
-   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/343.jpg?NC=1783956680"
-  },
-  {
-   "a": "The Red Wine Bluegrass Party n.18 - The Ligurian Session",
-   "t": "",
-   "v": "Teatro della Tosse",
-   "u": "https://teatrodellatosse.it/eventi/the-red-wine-bluegrass-party-n-18.htm",
-   "s": "2026-11-28",
-   "e": "2026-11-28",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "28 Novembre 2026",
-   "src": "tosse",
-   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/415.jpg?NC=1790862893"
   },
   {
    "a": "Lucas Debargue",
@@ -1684,7 +1689,7 @@
    "a": "Bruciabaracche",
    "t": "Last Christmas",
    "v": "Politeama Genovese",
-   "u": "https://www.politeamagenovese.it",
+   "u": "https://www.politeamagenovese.it/2026/07/01/bruciabaracche/",
    "s": "2026-12-26",
    "e": "2026-12-27",
    "c": "teatro",
@@ -3484,6 +3489,20 @@
    "p": "Da 75,00 € a 150,00 €",
    "d": "7 Luglio 2027",
    "src": "manuale",
+   "img": ""
+  },
+  {
+   "a": "Cavalli Marci",
+   "t": "Campa Cavallo",
+   "v": "Politeama Genovese",
+   "u": "https://www.politeamagenovese.it",
+   "s": "2027-10-01",
+   "e": "2027-10-02",
+   "c": "teatro",
+   "k": "Spettacolo",
+   "p": "46/40/34,50",
+   "d": "1 - 2 Ottobre 2027",
+   "src": "politeama",
    "img": ""
   }
  ]
