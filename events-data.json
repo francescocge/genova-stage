@@ -4,23 +4,23 @@
  "fonti": {
   "politeama": {
    "ok": true,
-   "n": 74,
-   "data": "2026-12-03"
+   "n": 75,
+   "data": "2026-12-04"
   },
   "nazionale": {
    "ok": true,
    "n": 93,
-   "data": "2026-12-03"
+   "data": "2026-12-04"
   },
   "carlofelice": {
    "ok": true,
    "n": 21,
-   "data": "2026-12-03"
+   "data": "2026-12-04"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-03"
+   "data": "2026-12-04"
   }
  },
  "cinema": {
@@ -41,12 +41,6 @@
      {
       "n": "UCI Cinemas Fiumara",
       "o": [
-       {
-        "h": "14:05",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
        {
         "h": "16:30",
         "l": "IT",
@@ -91,29 +85,6 @@
       ]
      },
      {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "15:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/59931"
-       },
-       {
-        "h": "19:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/59922"
-       },
-       {
-        "h": "20:25",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/59869"
-       }
-      ]
-     },
-     {
       "n": "Cinema Corallo",
       "o": [
        {
@@ -133,6 +104,29 @@
         "l": "IT",
         "f": "",
         "u": "https://corallo.ccgenova.18tickets.it/film/106466/0ecbdf80-d47e-471b-b32c-5161c3122da3#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "15:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/59931"
+       },
+       {
+        "h": "19:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/59922"
+       },
+       {
+        "h": "20:25",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/59869"
        }
       ]
      }
@@ -277,23 +271,6 @@
       ]
      },
      {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "16:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "21:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
       "n": "Cinema San Pietro",
       "o": [
        {
@@ -330,6 +307,23 @@
         "l": "IT",
         "f": "",
         "u": "https://ticket.cinebot.it/albatros/titolo/11218_la-notte-delle-frago"
+       }
+      ]
+     },
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "16:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "21:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      },
@@ -411,17 +405,6 @@
       ]
      },
      {
-      "n": "Cinema Odeon",
-      "o": [
-       {
-        "h": "15:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/102044/76a0ce54-e968-4159-a52a-5bc56ce35f80#theater-init"
-       }
-      ]
-     },
-     {
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
@@ -429,6 +412,17 @@
         "l": "IT",
         "f": "",
         "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003465/59926"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Odeon",
+      "o": [
+       {
+        "h": "15:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/102044/76a0ce54-e968-4159-a52a-5bc56ce35f80#theater-init"
        }
       ]
      }
@@ -476,6 +470,12 @@
        },
        {
         "h": "19:39",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "22:00",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
@@ -750,23 +750,6 @@
     "x": "Cecilia (Valentina Lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. Per fronteggiare un’improvvisa situazione di crisi chiede aiuto agli uomini della sua vita: Christophe (Valerio Mastandrea), i",
     "c": [
      {
-      "n": "Cinema City",
-      "o": [
-       {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://city.ccgenova.18tickets.it/film/104189/62ae0a28-bab4-43fc-adf4-b50750e0f5ae#theater-init"
-       },
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://city.ccgenova.18tickets.it/film/104189/46e60eec-6f7c-4f62-ac72-54f00d1209a7#theater-init"
-       }
-      ]
-     },
-     {
       "n": "Cinema Albatros",
       "o": [
        {
@@ -780,6 +763,23 @@
         "l": "IT",
         "f": "",
         "u": "https://ticket.cinebot.it/albatros/titolo/11215_e-andata-cosi"
+       }
+      ]
+     },
+     {
+      "n": "Cinema City",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://city.ccgenova.18tickets.it/film/104189/62ae0a28-bab4-43fc-adf4-b50750e0f5ae#theater-init"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://city.ccgenova.18tickets.it/film/104189/46e60eec-6f7c-4f62-ac72-54f00d1209a7#theater-init"
        }
       ]
      }
@@ -1044,6 +1044,17 @@
     "x": "",
     "c": [
      {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "19:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
@@ -1057,17 +1068,6 @@
         "l": "IT",
         "f": "",
         "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00004036/59862"
-       }
-      ]
-     },
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "19:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      }
@@ -1172,17 +1172,6 @@
     "x": "Nella parabola della streghetta dagli umili abiti rivive il consueto viaggio iniziatico di Miyazaki, spesso condotto tra i cieli (in precedenza ne Il castello nel cielo, mentre Porco rosso innalzerà ai massimi livelli il feeling eroico con ",
     "c": [
      {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "19:05",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
       "n": "Filmclub",
       "o": [
        {
@@ -1190,6 +1179,17 @@
         "l": "IT",
         "f": "",
         "u": "https://carignano.ccgenova.18tickets.it/film/106796/3f7628ed-4e62-4efd-b69b-69602841ce33#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "19:05",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      }
@@ -1347,7 +1347,7 @@
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
-        "h": "23:45",
+        "h": "00:15",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
@@ -1661,7 +1661,7 @@
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
-        "h": "22:00",
+        "h": "23:45",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
@@ -2209,7 +2209,7 @@
    "a": "Maurizio Lastrico",
    "t": "",
    "v": "Politeama Genovese",
-   "u": "https://www.politeamagenovese.it",
+   "u": "https://www.politeamagenovese.it/2026/07/01/maurizio-lastrico/",
    "s": "2026-12-31",
    "e": "2026-12-31",
    "c": "teatro",
@@ -2237,7 +2237,7 @@
    "a": "Maurizio Lastrico",
    "t": "",
    "v": "Politeama Genovese",
-   "u": "https://www.politeamagenovese.it",
+   "u": "https://www.politeamagenovese.it/2026/07/01/maurizio-lastrico/",
    "s": "2027-01-02",
    "e": "2027-01-05",
    "c": "teatro",
@@ -3284,7 +3284,7 @@
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/641.jpg?NC=105201"
   },
   {
-   "a": "PanPers",
+   "a": "e 1 aprile PanPers",
    "t": "Terapia di coppia",
    "v": "Politeama Genovese",
    "u": "https://www.politeamagenovese.it",
@@ -3292,7 +3292,7 @@
    "e": "2027-03-31",
    "c": "teatro",
    "k": "Spettacolo",
-   "p": "34,50/29",
+   "p": "",
    "d": "31 Marzo 2027",
    "src": "politeama",
    "img": ""
@@ -3519,6 +3519,20 @@
    "p": "",
    "d": "16 - 21 Aprile 2027",
    "src": "carlofelice",
+   "img": ""
+  },
+  {
+   "a": "Pirati dei Caruggi",
+   "t": "Nuovo spettacolo",
+   "v": "Politeama Genovese",
+   "u": "https://www.politeamagenovese.it/2026/12/03/pirati-dei-caruggi/",
+   "s": "2027-04-16",
+   "e": "2027-04-17",
+   "c": "teatro",
+   "k": "Spettacolo",
+   "p": "37/31",
+   "d": "16 - 17 Aprile 2027",
+   "src": "politeama",
    "img": ""
   },
   {
