@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 75,
-   "data": "2026-12-04"
+   "data": "2026-12-05"
   },
   "nazionale": {
    "ok": true,
    "n": 93,
-   "data": "2026-12-04"
+   "data": "2026-12-05"
   },
   "carlofelice": {
    "ok": true,
    "n": 21,
-   "data": "2026-12-04"
+   "data": "2026-12-05"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-04"
+   "data": "2026-12-05"
   }
  },
  "cinema": {
@@ -39,25 +39,25 @@
     "x": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da s",
     "c": [
      {
-      "n": "UCI Cinemas Fiumara",
+      "n": "The Space Cinema Porto Antico",
       "o": [
        {
-        "h": "16:30",
+        "h": "15:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/59931"
        },
        {
         "h": "19:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/59922"
        },
        {
-        "h": "22:10",
+        "h": "20:25",
         "l": "IT",
         "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/59869"
        }
       ]
      },
@@ -108,25 +108,25 @@
       ]
      },
      {
-      "n": "The Space Cinema Porto Antico",
+      "n": "UCI Cinemas Fiumara",
       "o": [
        {
-        "h": "15:00",
+        "h": "16:30",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/59931"
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
         "h": "19:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/59922"
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "20:25",
+        "h": "22:10",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/59869"
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      }
@@ -145,17 +145,6 @@
     "p": "locandine-cinema/hexe-il-regno-delle-streghe.jpg",
     "x": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
     "c": [
-     {
-      "n": "Cinema Odeon",
-      "o": [
-       {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/104222/5dc2efb1-5f13-458d-bbdb-f9d622b80ed2#theater-init"
-       }
-      ]
-     },
      {
       "n": "UCI Cinemas Fiumara",
       "o": [
@@ -192,6 +181,23 @@
       ]
      },
      {
+      "n": "Cinema Albatros",
+      "o": [
+       {
+        "h": "15:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11221_hexe-il-regno-delle"
+       },
+       {
+        "h": "20:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11221_hexe-il-regno-delle"
+       }
+      ]
+     },
+     {
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
@@ -209,19 +215,13 @@
       ]
      },
      {
-      "n": "Cinema Albatros",
+      "n": "Cinema Odeon",
       "o": [
        {
-        "h": "15:00",
+        "h": "16:00",
         "l": "IT",
         "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11221_hexe-il-regno-delle"
-       },
-       {
-        "h": "20:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11221_hexe-il-regno-delle"
+        "u": "https://odeon.ccgenova.18tickets.it/film/104222/5dc2efb1-5f13-458d-bbdb-f9d622b80ed2#theater-init"
        }
       ]
      },
@@ -405,17 +405,6 @@
       ]
      },
      {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "17:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003465/59926"
-       }
-      ]
-     },
-     {
       "n": "Cinema Odeon",
       "o": [
        {
@@ -423,6 +412,17 @@
         "l": "IT",
         "f": "",
         "u": "https://odeon.ccgenova.18tickets.it/film/102044/76a0ce54-e968-4159-a52a-5bc56ce35f80#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "17:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003465/59926"
        }
       ]
      }
@@ -518,34 +518,6 @@
     "x": "",
     "c": [
      {
-      "n": "Cinema Odeon",
-      "o": [
-       {
-        "h": "18:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/99998/88f36022-e799-4083-b98e-a2b5035a26f2#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "13:35",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003866/59920"
-       },
-       {
-        "h": "21:35",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003866/59923"
-       }
-      ]
-     },
-     {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
@@ -569,6 +541,17 @@
       ]
      },
      {
+      "n": "Cinema Odeon",
+      "o": [
+       {
+        "h": "18:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/99998/88f36022-e799-4083-b98e-a2b5035a26f2#theater-init"
+       }
+      ]
+     },
+     {
       "n": "Nuovo Cinema Palmaro",
       "o": [
        {
@@ -576,6 +559,23 @@
         "l": "IT",
         "f": "",
         "u": "https://ticket.cinebot.it/palmaro/titolo/573_scrooge-e-gli-spirit"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "13:35",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003866/59920"
+       },
+       {
+        "h": "21:35",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003866/59923"
        }
       ]
      }
@@ -591,6 +591,23 @@
     "p": "locandine-cinema/ti-presento-i-fotter.jpg",
     "x": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
     "c": [
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "10:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "21:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
      {
       "n": "The Space Cinema Porto Antico",
       "o": [
@@ -613,23 +630,6 @@
         "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003596/59930"
        }
       ]
-     },
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "10:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "21:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
      }
     ]
    },
@@ -644,17 +644,6 @@
     "x": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’a",
     "c": [
      {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "11:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003942/59924"
-       }
-      ]
-     },
-     {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
@@ -662,6 +651,17 @@
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "11:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003942/59924"
        }
       ]
      },
@@ -717,17 +717,6 @@
       ]
      },
      {
-      "n": "Cineclub Fritz Lang",
-      "o": [
-       {
-        "h": "18:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.fritzlang.it/"
-       }
-      ]
-     },
-     {
       "n": "Club Amici del Cinema",
       "o": [
        {
@@ -735,6 +724,17 @@
         "l": "IT",
         "f": "",
         "u": "http://www.clubamicidelcinema.it/"
+       }
+      ]
+     },
+     {
+      "n": "Cineclub Fritz Lang",
+      "o": [
+       {
+        "h": "18:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.fritzlang.it/"
        }
       ]
      }
@@ -750,23 +750,6 @@
     "x": "Cecilia (Valentina Lodovini), determinata e appassionata, due figli a carico e tre relazioni fallite alle spalle. Per fronteggiare un’improvvisa situazione di crisi chiede aiuto agli uomini della sua vita: Christophe (Valerio Mastandrea), i",
     "c": [
      {
-      "n": "Cinema Albatros",
-      "o": [
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11215_e-andata-cosi"
-       },
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11215_e-andata-cosi"
-       }
-      ]
-     },
-     {
       "n": "Cinema City",
       "o": [
        {
@@ -780,6 +763,23 @@
         "l": "IT",
         "f": "",
         "u": "https://city.ccgenova.18tickets.it/film/104189/46e60eec-6f7c-4f62-ac72-54f00d1209a7#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Albatros",
+      "o": [
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11215_e-andata-cosi"
+       },
+       {
+        "h": "21:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11215_e-andata-cosi"
        }
       ]
      }
@@ -840,23 +840,6 @@
     "x": "Antonio, fuggito molti anni fa da Napoli, ha costruito a Milano una famiglia e una carriera di successo, lontano da sua madre Angela, una donna esagerata nel bene e nel male, irresistibile, antica e ostile come poche, che lo ha raggiunto pe",
     "c": [
      {
-      "n": "Cinema Corallo",
-      "o": [
-       {
-        "h": "16:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://corallo.ccgenova.18tickets.it/film/101978/9780aa09-80a1-4fe6-954d-1c9fe8ef2e6f#theater-init"
-       },
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://corallo.ccgenova.18tickets.it/film/101978/b2a1e896-dc41-48a2-bc07-1431c6b2dbc8#theater-init"
-       }
-      ]
-     },
-     {
       "n": "Cinema Albatros",
       "o": [
        {
@@ -870,6 +853,23 @@
         "l": "IT",
         "f": "",
         "u": "https://ticket.cinebot.it/albatros/titolo/11482_il-fuoco-che-ti-port"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Corallo",
+      "o": [
+       {
+        "h": "16:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://corallo.ccgenova.18tickets.it/film/101978/9780aa09-80a1-4fe6-954d-1c9fe8ef2e6f#theater-init"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://corallo.ccgenova.18tickets.it/film/101978/b2a1e896-dc41-48a2-bc07-1431c6b2dbc8#theater-init"
        }
       ]
      }
@@ -925,6 +925,17 @@
     "x": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
     "c": [
      {
+      "n": "Cinema San Siro",
+      "o": [
+       {
+        "h": "18:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.acecliguria.it/?page_id=801"
+       }
+      ]
+     },
+     {
       "n": "Cinema Sivori",
       "o": [
        {
@@ -946,17 +957,6 @@
         "u": "https://sivori.ccgenova.18tickets.it/film/98415/d6e22930-2b0e-44d8-9871-05de914ddb6f#theater-init"
        }
       ]
-     },
-     {
-      "n": "Cinema San Siro",
-      "o": [
-       {
-        "h": "18:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.acecliguria.it/?page_id=801"
-       }
-      ]
      }
     ]
    },
@@ -973,17 +973,6 @@
     "x": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata: quella che sembra una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Grazie alla sua vivida immaginazione, Walter si r",
     "c": [
      {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "16:25",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003845/59921"
-       }
-      ]
-     },
-     {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
@@ -997,6 +986,17 @@
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "16:25",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003845/59921"
        }
       ]
      }
@@ -1702,6 +1702,20 @@
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/733.jpg?NC=288385"
   },
   {
+   "a": "Tre secoli di città - a cura del Comune di Genova",
+   "t": "",
+   "v": "Teatro della Tosse",
+   "u": "https://teatrodellatosse.it/eventi/tre-secoli-di-citt.htm",
+   "s": "2026-11-23",
+   "e": "2026-12-11",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "23 Novembre - 11 Dicembre 2026",
+   "src": "tosse",
+   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/436.jpg?NC=1795095385"
+  },
+  {
    "a": "La Cena dei Cretini",
    "t": "",
    "v": "Politeama Genovese",
@@ -1828,7 +1842,7 @@
    "img": "https://teatrodellatosse.it/repository/eventi/horizontal/423.jpg?NC=1791987310"
   },
   {
-   "a": "Solitarium",
+   "a": "Solitarium - spettacolo rinviato",
    "t": "Teatro Gustavo Modena",
    "v": "Teatro Nazionale di Genova",
    "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/solitarium.htm",
