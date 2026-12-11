@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 75,
-   "data": "2026-12-10"
+   "data": "2026-12-11"
   },
   "nazionale": {
    "ok": true,
    "n": 93,
-   "data": "2026-12-10"
+   "data": "2026-12-11"
   },
   "carlofelice": {
    "ok": true,
    "n": 20,
-   "data": "2026-12-10"
+   "data": "2026-12-11"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-10"
+   "data": "2026-12-11"
   }
  },
  "cinema": {
@@ -38,29 +38,6 @@
     "p": "locandine-cinema/succedera-questa-notte.jpg",
     "x": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da s",
     "c": [
-     {
-      "n": "Cinema Ariston",
-      "o": [
-       {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ariston.ccgenova.18tickets.it/film/106466/3527dd02-9cfa-4ccd-a5fa-9250c5d7c8dd#theater-init"
-       },
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://ariston.ccgenova.18tickets.it/film/106466/4cd47db6-8943-411a-8a04-8e574f650c8d#theater-init"
-       },
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ariston.ccgenova.18tickets.it/film/106466/eb5e380e-863c-4867-9b0e-2e8665f2fb2b#theater-init"
-       }
-      ]
-     },
      {
       "n": "The Space Cinema Porto Antico",
       "o": [
@@ -81,6 +58,29 @@
         "l": "IT",
         "f": "",
         "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60026"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Ariston",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ariston.ccgenova.18tickets.it/film/106466/3527dd02-9cfa-4ccd-a5fa-9250c5d7c8dd#theater-init"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://ariston.ccgenova.18tickets.it/film/106466/4cd47db6-8943-411a-8a04-8e574f650c8d#theater-init"
+       },
+       {
+        "h": "21:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ariston.ccgenova.18tickets.it/film/106466/eb5e380e-863c-4867-9b0e-2e8665f2fb2b#theater-init"
        }
       ]
      },
@@ -171,6 +171,40 @@
       ]
      },
      {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "00:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60054"
+       },
+       {
+        "h": "13:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60023"
+       },
+       {
+        "h": "19:05",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60039"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Albatros",
+      "o": [
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11218_la-notte-delle-frago"
+       }
+      ]
+     },
+     {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
@@ -205,29 +239,6 @@
       ]
      },
      {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "00:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60054"
-       },
-       {
-        "h": "13:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60023"
-       },
-       {
-        "h": "19:05",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60039"
-       }
-      ]
-     },
-     {
       "n": "Nuovo Cinema Palmaro",
       "o": [
        {
@@ -254,28 +265,6 @@
     "x": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
     "c": [
      {
-      "n": "Cinema San Pietro",
-      "o": [
-       {
-        "h": "15:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://sanpietro.ccgenova.18tickets.it/film/104222/5bb191a7-0de0-4617-af58-f037c352f6cd#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Odeon",
-      "o": [
-       {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/104222/25c71638-2ae2-4319-9c3b-b6bfdc90a848#theater-init"
-       }
-      ]
-     },
-     {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
@@ -301,6 +290,28 @@
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "Cinema San Pietro",
+      "o": [
+       {
+        "h": "15:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://sanpietro.ccgenova.18tickets.it/film/104222/5bb191a7-0de0-4617-af58-f037c352f6cd#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Odeon",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/104222/25c71638-2ae2-4319-9c3b-b6bfdc90a848#theater-init"
        }
       ]
      },
@@ -542,6 +553,17 @@
     "x": "",
     "c": [
      {
+      "n": "Cinema Odeon",
+      "o": [
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/102044/ce119f41-365b-4e70-a985-5bac644c7d1c#theater-init"
+       }
+      ]
+     },
+     {
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
@@ -555,17 +577,6 @@
         "l": "IT",
         "f": "",
         "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003465/60030"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Odeon",
-      "o": [
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/102044/ce119f41-365b-4e70-a985-5bac644c7d1c#theater-init"
        }
       ]
      },
@@ -752,6 +763,17 @@
     "x": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che no",
     "c": [
      {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "11:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00004036/60027"
+       }
+      ]
+     },
+     {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
@@ -771,17 +793,6 @@
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "11:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00004036/60027"
        }
       ]
      }
@@ -846,17 +857,6 @@
     "x": "",
     "c": [
      {
-      "n": "Filmclub",
-      "o": [
-       {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://carignano.ccgenova.18tickets.it/film/108149/6cafd317-7b12-4d13-8668-28e774bad8fa#theater-init"
-       }
-      ]
-     },
-     {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
@@ -872,6 +872,17 @@
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
+     },
+     {
+      "n": "Filmclub",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://carignano.ccgenova.18tickets.it/film/108149/6cafd317-7b12-4d13-8668-28e774bad8fa#theater-init"
+       }
+      ]
      }
     ]
    },
@@ -884,6 +895,17 @@
     "p": "locandine-cinema/il-fuoco-che-ti-porti-dentro.jpg",
     "x": "Antonio, fuggito molti anni fa da Napoli, ha costruito a Milano una famiglia e una carriera di successo, lontano da sua madre Angela, una donna esagerata nel bene e nel male, irresistibile, antica e ostile come poche, che lo ha raggiunto pe",
     "c": [
+     {
+      "n": "Cinema Corallo",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://corallo.ccgenova.18tickets.it/film/101978/f6ea3a88-fa0a-45ef-8a0b-02289a0f54e3#theater-init"
+       }
+      ]
+     },
      {
       "n": "Cinema Albatros",
       "o": [
@@ -898,17 +920,6 @@
         "l": "IT",
         "f": "",
         "u": "https://ticket.cinebot.it/albatros/titolo/11482_il-fuoco-che-ti-port"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Corallo",
-      "o": [
-       {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://corallo.ccgenova.18tickets.it/film/101978/f6ea3a88-fa0a-45ef-8a0b-02289a0f54e3#theater-init"
        }
       ]
      }
@@ -1911,6 +1922,20 @@
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/724.jpg?NC=279816"
   },
   {
+   "a": "2027 Formidable! Aznavour",
+   "t": "",
+   "v": "Politeama Genovese",
+   "u": "https://www.politeamagenovese.it",
+   "s": "2026-12-13",
+   "e": "2026-12-13",
+   "c": "teatro",
+   "k": "Spettacolo",
+   "p": "",
+   "d": "13 Dicembre 2026",
+   "src": "politeama",
+   "img": ""
+  },
+  {
    "a": "Alessandro Cattelan",
    "t": "Benvenuto nell’Ai!",
    "v": "Politeama Genovese",
@@ -2021,6 +2046,20 @@
    "d": "18 - 19 Dicembre 2026",
    "src": "tosse",
    "img": "https://teatrodellatosse.it/repository/eventi/horizontal/353.jpg?NC=1784104154"
+  },
+  {
+   "a": "Assemblea Musicale Teatrale - Concerto di cose vecchie e nuove dedicato a Francesco Guccini",
+   "t": "",
+   "v": "Teatro della Tosse",
+   "u": "https://teatrodellatosse.it/eventi/assemblea-musicale-teatrale-guccini.htm",
+   "s": "2026-12-19",
+   "e": "2026-12-19",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "19 Dicembre 2026",
+   "src": "tosse",
+   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/377.jpg?NC=1789132681"
   },
   {
    "a": "Merry christmas",
@@ -2219,20 +2258,6 @@
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/652.jpg?NC=181263"
   },
   {
-   "a": "Formidable! Aznavour",
-   "t": "",
-   "v": "Politeama Genovese",
-   "u": "https://www.politeamagenovese.it/2026/11/13/formidabile-aznavour/",
-   "s": "2027-01-08",
-   "e": "2027-01-08",
-   "c": "teatro",
-   "k": "Spettacolo",
-   "p": "54,05/48,30/39,10",
-   "d": "8 Gennaio 2027",
-   "src": "politeama",
-   "img": ""
-  },
-  {
    "a": "Il Lago dei Cigni",
    "t": "",
    "v": "Teatro Carlo Felice",
@@ -2320,7 +2345,7 @@
    "a": "Marta e Gianluca",
    "t": "Io e Gianlu",
    "v": "Politeama Genovese",
-   "u": "https://www.politeamagenovese.it",
+   "u": "https://www.politeamagenovese.it/2026/07/01/marta-e-gianluca/",
    "s": "2027-01-15",
    "e": "2027-01-16",
    "c": "teatro",
@@ -2754,13 +2779,13 @@
    "a": "Antonio Ornano",
    "t": "Il bar sotto il mare",
    "v": "Politeama Genovese",
-   "u": "https://www.politeamagenovese.it",
+   "u": "https://www.politeamagenovese.it/2026/07/01/antonio-ornano/",
    "s": "2027-02-18",
-   "e": "2027-02-20",
+   "e": "2027-02-21",
    "c": "teatro",
    "k": "Spettacolo",
    "p": "37/31",
-   "d": "18 - 20 Febbraio 2027",
+   "d": "18 - 21 Febbraio 2027",
    "src": "politeama",
    "img": ""
   },
