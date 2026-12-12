@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 75,
-   "data": "2026-12-11"
+   "data": "2026-12-12"
   },
   "nazionale": {
    "ok": true,
    "n": 93,
-   "data": "2026-12-11"
+   "data": "2026-12-12"
   },
   "carlofelice": {
    "ok": true,
    "n": 20,
-   "data": "2026-12-11"
+   "data": "2026-12-12"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-11"
+   "data": "2026-12-12"
   }
  },
  "cinema": {
@@ -38,29 +38,6 @@
     "p": "locandine-cinema/succedera-questa-notte.jpg",
     "x": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da s",
     "c": [
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "15:55",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60024"
-       },
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60025"
-       },
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60026"
-       }
-      ]
-     },
      {
       "n": "Cinema Ariston",
       "o": [
@@ -104,6 +81,29 @@
         "l": "IT",
         "f": "",
         "u": "https://corallo.ccgenova.18tickets.it/film/106466/1e180ff7-0375-4929-923e-6c6cf3b598f9#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "15:55",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60024"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60025"
+       },
+       {
+        "h": "21:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60026"
        }
       ]
      },
@@ -171,40 +171,6 @@
       ]
      },
      {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "00:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60054"
-       },
-       {
-        "h": "13:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60023"
-       },
-       {
-        "h": "19:05",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60039"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Albatros",
-      "o": [
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11218_la-notte-delle-frago"
-       }
-      ]
-     },
-     {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
@@ -218,6 +184,17 @@
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Albatros",
+      "o": [
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11218_la-notte-delle-frago"
        }
       ]
      },
@@ -248,6 +225,23 @@
         "u": "https://ticket.cinebot.it/palmaro/titolo/575_la-notte-delle-frago"
        }
       ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "13:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60023"
+       },
+       {
+        "h": "19:05",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60039"
+       }
+      ]
      }
     ]
    },
@@ -264,6 +258,23 @@
     "p": "locandine-cinema/hexe-il-regno-delle-streghe.jpg",
     "x": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
     "c": [
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "11:05",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60036"
+       },
+       {
+        "h": "16:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60033"
+       }
+      ]
+     },
      {
       "n": "UCI Cinemas Fiumara",
       "o": [
@@ -305,34 +316,6 @@
       ]
      },
      {
-      "n": "Cinema Odeon",
-      "o": [
-       {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/104222/25c71638-2ae2-4319-9c3b-b6bfdc90a848#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "11:05",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60036"
-       },
-       {
-        "h": "16:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60033"
-       }
-      ]
-     },
-     {
       "n": "Nuovo Cinema Palmaro",
       "o": [
        {
@@ -340,6 +323,17 @@
         "l": "IT",
         "f": "",
         "u": "https://ticket.cinebot.it/palmaro/evento/2960_hexe-il-regno-delle"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Odeon",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/104222/25c71638-2ae2-4319-9c3b-b6bfdc90a848#theater-init"
        }
       ]
      }
@@ -479,69 +473,6 @@
     ]
    },
    {
-    "t": "Scrooge e gli spiriti del Natale",
-    "g": [
-     "Fantasy",
-     "Commedia"
-    ],
-    "d": 120,
-    "p": "locandine-cinema/scrooge-e-gli-spiriti-del-natale.jpg",
-    "x": "",
-    "c": [
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "00:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003866/60055"
-       },
-       {
-        "h": "13:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003866/60032"
-       },
-       {
-        "h": "19:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003866/60034"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Odeon",
-      "o": [
-       {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/99998/3c433d4d-2f6c-4802-b388-db87f45360fd#theater-init"
-       },
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/99998/29135c00-d598-43cb-b3a0-d28341d0b646#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "22:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     }
-    ]
-   },
-   {
     "t": "Hunger Games - L'alba sulla mietitura",
     "g": [
      "Fantascienza",
@@ -552,17 +483,6 @@
     "p": "locandine-cinema/hunger-games-l-alba-sulla-mietitura.jpg",
     "x": "",
     "c": [
-     {
-      "n": "Cinema Odeon",
-      "o": [
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/102044/ce119f41-365b-4e70-a985-5bac644c7d1c#theater-init"
-       }
-      ]
-     },
      {
       "n": "The Space Cinema Porto Antico",
       "o": [
@@ -581,6 +501,17 @@
       ]
      },
      {
+      "n": "Cinema Odeon",
+      "o": [
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/102044/ce119f41-365b-4e70-a985-5bac644c7d1c#theater-init"
+       }
+      ]
+     },
+     {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
@@ -591,6 +522,63 @@
        },
        {
         "h": "21:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Scrooge e gli spiriti del Natale",
+    "g": [
+     "Fantasy",
+     "Commedia"
+    ],
+    "d": 120,
+    "p": "locandine-cinema/scrooge-e-gli-spiriti-del-natale.jpg",
+    "x": "",
+    "c": [
+     {
+      "n": "Cinema Odeon",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/99998/3c433d4d-2f6c-4802-b388-db87f45360fd#theater-init"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/99998/29135c00-d598-43cb-b3a0-d28341d0b646#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "13:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003866/60032"
+       },
+       {
+        "h": "19:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003866/60034"
+       }
+      ]
+     },
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "22:30",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
@@ -651,58 +639,6 @@
     ]
    },
    {
-    "t": "Ti presento i Fotter",
-    "g": [
-     "Commedia",
-     "Romance"
-    ],
-    "d": 105,
-    "p": "locandine-cinema/ti-presento-i-fotter.jpg",
-    "x": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
-    "c": [
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "20:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "00:25",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003596/60056"
-       },
-       {
-        "h": "14:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003596/60028"
-       },
-       {
-        "h": "22:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003596/60035"
-       },
-       {
-        "h": "23:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003596/60057"
-       }
-      ]
-     }
-    ]
-   },
-   {
     "t": "Shrek",
     "g": [
      "Animazione",
@@ -745,7 +681,7 @@
         "h": "15:00",
         "l": "IT",
         "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11671_shrek-25th-anniversa"
+        "u": "https://ticket.cinebot.it/albatros/evento/83524_shrek-25th-anniversa"
        }
       ]
      }
@@ -762,17 +698,6 @@
     "p": "locandine-cinema/spider-man-brand-new-day.jpg",
     "x": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che no",
     "c": [
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "11:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00004036/60027"
-       }
-      ]
-     },
      {
       "n": "UCI Cinemas Fiumara",
       "o": [
@@ -793,6 +718,17 @@
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "11:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00004036/60027"
        }
       ]
      }
@@ -1003,6 +939,46 @@
     ]
    },
    {
+    "t": "Ti presento i Fotter",
+    "g": [
+     "Commedia",
+     "Romance"
+    ],
+    "d": 105,
+    "p": "locandine-cinema/ti-presento-i-fotter.jpg",
+    "x": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
+    "c": [
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "20:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "14:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003596/60028"
+       },
+       {
+        "h": "22:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003596/60035"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "t": "Dio ride",
     "g": [
      "Commedia",
@@ -1013,17 +989,6 @@
     "x": "Nel cuore del ‘600, Frate Leopoldo da Casamacchia racconta il Vangelo con una gioia e una libertà mai viste prima. Mentre la Chiesa parla in latino, lui parla alla gente di un Dio vicino, capace di portare sollievo, speranza e persino di ri",
     "c": [
      {
-      "n": "Cinema San Siro",
-      "o": [
-       {
-        "h": "18:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.acecliguria.it/?page_id=801"
-       }
-      ]
-     },
-     {
       "n": "Cineclub Nickelodeon",
       "o": [
        {
@@ -1031,6 +996,17 @@
         "l": "IT",
         "f": "",
         "u": "https://www.liveticket.it/evento.aspx?Id=721024"
+       }
+      ]
+     },
+     {
+      "n": "Cinema San Siro",
+      "o": [
+       {
+        "h": "18:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.acecliguria.it/?page_id=801"
        }
       ]
      }
