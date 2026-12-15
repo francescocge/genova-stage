@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 75,
-   "data": "2026-12-14"
+   "data": "2026-12-15"
   },
   "nazionale": {
    "ok": true,
    "n": 93,
-   "data": "2026-12-14"
+   "data": "2026-12-15"
   },
   "carlofelice": {
    "ok": true,
    "n": 19,
-   "data": "2026-12-14"
+   "data": "2026-12-15"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-14"
+   "data": "2026-12-15"
   }
  },
  "cinema": {
@@ -260,13 +260,13 @@
         "h": "11:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58938"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60061"
        },
        {
         "h": "11:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60061"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58938"
        },
        {
         "h": "12:00",
@@ -381,6 +381,12 @@
         "l": "IT",
         "f": "",
         "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60086"
+       },
+       {
+        "h": "23:25",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60128"
        }
       ]
      },
@@ -419,41 +425,6 @@
     "p": "locandine-cinema/dune-parte-tre.jpg",
     "x": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma ",
     "c": [
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "12:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60069"
-       },
-       {
-        "h": "13:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/59250"
-       },
-       {
-        "h": "17:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/59251"
-       },
-       {
-        "h": "20:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/59252"
-       },
-       {
-        "h": "21:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60072"
-       }
-      ]
-     },
      {
       "n": "UCI Cinemas Fiumara",
       "o": [
@@ -550,6 +521,41 @@
       ]
      },
      {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "12:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60069"
+       },
+       {
+        "h": "13:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/59250"
+       },
+       {
+        "h": "17:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/59251"
+       },
+       {
+        "h": "20:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/59252"
+       },
+       {
+        "h": "21:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60072"
+       }
+      ]
+     },
+     {
       "n": "Cinema America",
       "o": [
        {
@@ -586,19 +592,13 @@
     "x": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da s",
     "c": [
      {
-      "n": "The Space Cinema Porto Antico",
+      "n": "UCI Cinemas Fiumara",
       "o": [
        {
-        "h": "16:35",
+        "h": "13:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60070"
-       },
-       {
-        "h": "19:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60071"
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      },
@@ -649,13 +649,19 @@
       ]
      },
      {
-      "n": "UCI Cinemas Fiumara",
+      "n": "The Space Cinema Porto Antico",
       "o": [
        {
-        "h": "13:00",
+        "h": "16:35",
         "l": "IT",
         "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60070"
+       },
+       {
+        "h": "19:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60071"
        }
       ]
      }
@@ -670,6 +676,23 @@
     "p": "locandine-cinema/la-notte-delle-fragole.jpg",
     "x": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo ",
     "c": [
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "11:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60096"
+       },
+       {
+        "h": "22:55",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60090"
+       }
+      ]
+     },
      {
       "n": "Cinema America",
       "o": [
@@ -690,23 +713,6 @@
         "l": "IT",
         "f": "",
         "u": "https://america.ccgenova.18tickets.it/film/104156/c8ef97ca-254f-4a4d-a0c5-39135d8cd471#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "11:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60096"
-       },
-       {
-        "h": "22:55",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60090"
        }
       ]
      },
@@ -762,29 +768,6 @@
       ]
      },
      {
-      "n": "Cinema Albatros",
-      "o": [
-       {
-        "h": "16:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11620_i-swear-pi-forte-di"
-       },
-       {
-        "h": "18:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11620_i-swear-pi-forte-di"
-       },
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11620_i-swear-pi-forte-di"
-       }
-      ]
-     },
-     {
       "n": "Cinema City",
       "o": [
        {
@@ -804,6 +787,29 @@
         "l": "IT",
         "f": "",
         "u": "https://city.ccgenova.18tickets.it/film/103496/e57df0e4-3b61-411d-9a03-1ecb395d40e6#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Albatros",
+      "o": [
+       {
+        "h": "16:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11620_i-swear-pi-forte-di"
+       },
+       {
+        "h": "18:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11620_i-swear-pi-forte-di"
+       },
+       {
+        "h": "21:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11620_i-swear-pi-forte-di"
        }
       ]
      }
@@ -1243,34 +1249,6 @@
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/733.jpg?NC=288385"
   },
   {
-   "a": "Equus",
-   "t": "Teatro Eleonora Duse",
-   "v": "Teatro Nazionale di Genova",
-   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/equus-62280.htm",
-   "s": "2026-12-04",
-   "e": "2026-12-12",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "4 - 12 Dicembre 2026",
-   "src": "nazionale",
-   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/660.jpg?NC=129194"
-  },
-  {
-   "a": "Heroes",
-   "t": "",
-   "v": "Teatro della Tosse",
-   "u": "https://teatrodellatosse.it/eventi/heroes.htm",
-   "s": "2026-12-10",
-   "e": "2026-12-12",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "10 - 12 Dicembre 2026",
-   "src": "tosse",
-   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/367.jpg?NC=1789737586"
-  },
-  {
    "a": "La ultima vez (cena clandestina)",
    "t": "",
    "v": "Teatro della Tosse",
@@ -1285,20 +1263,6 @@
    "img": "https://teatrodellatosse.it/repository/eventi/horizontal/366.jpg?NC=1785157700"
   },
   {
-   "a": "Fratello Sole, Sorella Luna",
-   "t": "",
-   "v": "Politeama Genovese",
-   "u": "https://www.politeamagenovese.it/2026/05/13/fratello-sole-sorella-luna/",
-   "s": "2026-12-11",
-   "e": "2026-12-12",
-   "c": "teatro",
-   "k": "Spettacolo",
-   "p": "46/40/34,50",
-   "d": "11 - 12 Dicembre 2026",
-   "src": "politeama",
-   "img": ""
-  },
-  {
    "a": "Lo Zar",
    "t": "Teatro Ivo Chiesa",
    "v": "Teatro Nazionale di Genova",
@@ -1311,20 +1275,6 @@
    "d": "11 - 13 Dicembre 2026",
    "src": "nazionale",
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/631.jpg?NC=262002"
-  },
-  {
-   "a": "Vizita",
-   "t": "Teatro Gustavo Modena",
-   "v": "Teatro Nazionale di Genova",
-   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/vizita.htm",
-   "s": "2026-12-11",
-   "e": "2026-12-12",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "11 - 12 Dicembre 2026",
-   "src": "nazionale",
-   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/625.jpg?NC=202815"
   },
   {
    "a": "100 Miles to go",
@@ -1932,7 +1882,7 @@
    "a": "Fabio Concato",
    "t": "Altro di me",
    "v": "Politeama Genovese",
-   "u": "https://www.politeamagenovese.it",
+   "u": "https://www.politeamagenovese.it/2026/04/01/fabio-concato/",
    "s": "2027-01-26",
    "e": "2027-01-26",
    "c": "concerto",
