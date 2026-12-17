@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 75,
-   "data": "2026-12-16"
+   "data": "2026-12-17"
   },
   "nazionale": {
    "ok": true,
-   "n": 93,
-   "data": "2026-12-16"
+   "n": 94,
+   "data": "2026-12-17"
   },
   "carlofelice": {
    "ok": true,
    "n": 19,
-   "data": "2026-12-16"
+   "data": "2026-12-17"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-16"
+   "data": "2026-12-17"
   }
  },
  "cinema": {
@@ -38,6 +38,155 @@
     "p": "locandine-cinema/avengers-doomsday.jpg",
     "x": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi ",
     "c": [
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "00:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "09:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "10:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "11:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "11:40",
+        "l": "VOS",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "12:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "13:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "14:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "14:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "15:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "16:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "16:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "17:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "18:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "18:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "19:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "20:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "20:40",
+        "l": "VOS",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "21:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "21:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "22:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "22:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "23:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "23:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
      {
       "n": "The Space Cinema Porto Antico",
       "o": [
@@ -158,131 +307,6 @@
       ]
      },
      {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "00:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "09:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "10:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "11:40",
-        "l": "VOS",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "12:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "13:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "14:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "15:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "16:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "16:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "17:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "18:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "19:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "20:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "20:40",
-        "l": "VOS",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "21:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "21:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "22:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "23:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "23:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
       "n": "Cinema Odeon",
       "o": [
        {
@@ -317,35 +341,6 @@
     "x": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passio",
     "c": [
      {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "09:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "15:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "18:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "21:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
@@ -371,6 +366,35 @@
         "l": "IT",
         "f": "",
         "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60215"
+       }
+      ]
+     },
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "09:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "15:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "18:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "21:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      },
@@ -544,29 +568,6 @@
       ]
      },
      {
-      "n": "Cinema America",
-      "o": [
-       {
-        "h": "15:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://america.ccgenova.18tickets.it/film/107654/380bab3a-74b5-413a-a91b-370237453ba4#theater-init"
-       },
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://america.ccgenova.18tickets.it/film/107654/9168c2a8-575a-4265-9d39-c56fda359d39#theater-init"
-       },
-       {
-        "h": "21:30",
-        "l": "VOS",
-        "f": "",
-        "u": "https://america.ccgenova.18tickets.it/film/107951/57832c96-9975-493e-81be-35222b9af1c0#theater-init"
-       }
-      ]
-     },
-     {
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
@@ -600,6 +601,29 @@
         "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60262"
        }
       ]
+     },
+     {
+      "n": "Cinema America",
+      "o": [
+       {
+        "h": "15:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://america.ccgenova.18tickets.it/film/107654/380bab3a-74b5-413a-a91b-370237453ba4#theater-init"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://america.ccgenova.18tickets.it/film/107654/9168c2a8-575a-4265-9d39-c56fda359d39#theater-init"
+       },
+       {
+        "h": "21:30",
+        "l": "VOS",
+        "f": "",
+        "u": "https://america.ccgenova.18tickets.it/film/107951/57832c96-9975-493e-81be-35222b9af1c0#theater-init"
+       }
+      ]
      }
     ]
    },
@@ -614,52 +638,6 @@
     "p": "locandine-cinema/succedera-questa-notte.jpg",
     "x": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da s",
     "c": [
-     {
-      "n": "Cinema Ariston",
-      "o": [
-       {
-        "h": "16:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://ariston.ccgenova.18tickets.it/film/106466/d67306c3-6faf-4fd2-9e1d-3e8887795dbb#theater-init"
-       },
-       {
-        "h": "19:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ariston.ccgenova.18tickets.it/film/106466/5d52b1fb-608a-4b48-a6ec-fc86e6f4c5fa#theater-init"
-       },
-       {
-        "h": "21:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://ariston.ccgenova.18tickets.it/film/106466/4c1f96fb-6e35-416e-b3bf-0500bf07cd59#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Corallo",
-      "o": [
-       {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://corallo.ccgenova.18tickets.it/film/106466/584b2fcf-140a-4ba6-a200-57b8fc8d0104#theater-init"
-       },
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://corallo.ccgenova.18tickets.it/film/106466/f766f3f1-5700-4355-aa84-9cfc4ee2b2c2#theater-init"
-       },
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://corallo.ccgenova.18tickets.it/film/106466/cd057df7-1c90-48a4-9e57-8ec674af38fa#theater-init"
-       }
-      ]
-     },
      {
       "n": "The Space Cinema Porto Antico",
       "o": [
@@ -689,6 +667,52 @@
       ]
      },
      {
+      "n": "Cinema Corallo",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://corallo.ccgenova.18tickets.it/film/106466/584b2fcf-140a-4ba6-a200-57b8fc8d0104#theater-init"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://corallo.ccgenova.18tickets.it/film/106466/f766f3f1-5700-4355-aa84-9cfc4ee2b2c2#theater-init"
+       },
+       {
+        "h": "21:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://corallo.ccgenova.18tickets.it/film/106466/cd057df7-1c90-48a4-9e57-8ec674af38fa#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Ariston",
+      "o": [
+       {
+        "h": "16:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://ariston.ccgenova.18tickets.it/film/106466/d67306c3-6faf-4fd2-9e1d-3e8887795dbb#theater-init"
+       },
+       {
+        "h": "19:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ariston.ccgenova.18tickets.it/film/106466/5d52b1fb-608a-4b48-a6ec-fc86e6f4c5fa#theater-init"
+       },
+       {
+        "h": "21:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://ariston.ccgenova.18tickets.it/film/106466/4c1f96fb-6e35-416e-b3bf-0500bf07cd59#theater-init"
+       }
+      ]
+     },
+     {
       "n": "Cinema San Pietro",
       "o": [
        {
@@ -712,23 +736,6 @@
     "x": "",
     "c": [
      {
-      "n": "Cinema Albatros",
-      "o": [
-       {
-        "h": "15:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11620_i-swear-pi-forte-di"
-       },
-       {
-        "h": "19:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11620_i-swear-pi-forte-di"
-       }
-      ]
-     },
-     {
       "n": "Cinema Ariston",
       "o": [
        {
@@ -750,6 +757,23 @@
         "u": "https://ariston.ccgenova.18tickets.it/film/108215/beb061aa-27cb-4b4e-ba72-6255e00b348e#theater-init"
        }
       ]
+     },
+     {
+      "n": "Cinema Albatros",
+      "o": [
+       {
+        "h": "15:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11620_i-swear-pi-forte-di"
+       },
+       {
+        "h": "19:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11620_i-swear-pi-forte-di"
+       }
+      ]
      }
     ]
    },
@@ -767,23 +791,6 @@
     "x": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
     "c": [
      {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "09:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "16:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
@@ -797,6 +804,23 @@
         "l": "IT",
         "f": "",
         "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60236"
+       }
+      ]
+     },
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "09:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "16:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      }
@@ -886,6 +910,51 @@
       "o": [
        {
         "h": "18:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.acecliguria.it/?page_id=801"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Dio ride",
+    "g": [
+     "Commedia",
+     "Dramma"
+    ],
+    "d": 114,
+    "p": "locandine-cinema/dio-ride.jpg",
+    "x": "Nel cuore del ‘600, Frate Leopoldo da Casamacchia racconta il Vangelo con una gioia e una libertà mai viste prima. Mentre la Chiesa parla in latino, lui parla alla gente di un Dio vicino, capace di portare sollievo, speranza e persino di ri",
+    "c": [
+     {
+      "n": "Cineclub Nickelodeon",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.liveticket.it/evento.aspx?Id=722934"
+       }
+      ]
+     },
+     {
+      "n": "Club Amici del Cinema",
+      "o": [
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "http://www.clubamicidelcinema.it/"
+       }
+      ]
+     },
+     {
+      "n": "Cinema San Siro",
+      "o": [
+       {
+        "h": "15:30",
         "l": "IT",
         "f": "",
         "u": "https://www.acecliguria.it/?page_id=801"
@@ -1017,17 +1086,6 @@
     "x": "",
     "c": [
      {
-      "n": "Cinema Odeon",
-      "o": [
-       {
-        "h": "15:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/102044/46252d1c-ecca-4533-a882-d0e529d25a5c#theater-init"
-       }
-      ]
-     },
-     {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
@@ -1035,6 +1093,17 @@
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Odeon",
+      "o": [
+       {
+        "h": "15:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/102044/46252d1c-ecca-4533-a882-d0e529d25a5c#theater-init"
        }
       ]
      }
@@ -1100,6 +1169,36 @@
         "l": "IT",
         "f": "",
         "u": "https://ticket.cinebot.it/albatros/titolo/11995_l-estranea"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Mary Anning - Cacciatrice di fossili",
+    "g": [
+     "Animazione",
+     "Famiglia",
+     "Avventura"
+    ],
+    "d": 70,
+    "p": "locandine-cinema/mary-anning-cacciatrice-di-fossili.jpg",
+    "x": "A 12 anni, Mary è un’adolescente determinata e curiosa, trascorre le sue giornate intenta a esplorare la costa alla ricerca di fossili, quelle strane pietre provenienti da un’altra epoca. È convinta che se riuscirà a svelare il segreto di u",
+    "c": [
+     {
+      "n": "Filmclub",
+      "o": [
+       {
+        "h": "10:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://carignano.ccgenova.18tickets.it/film/110492/2ae428ca-2976-4375-b2ce-babc95b26dbd#theater-init"
+       },
+       {
+        "h": "17:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://carignano.ccgenova.18tickets.it/film/110525/c26cf6a1-9310-438e-81b1-571d86e2ce9c#theater-init"
        }
       ]
      }
@@ -1172,29 +1271,6 @@
         "l": "IT",
         "f": "",
         "u": "https://www.fritzlang.it/"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Dio ride",
-    "g": [
-     "Commedia",
-     "Dramma"
-    ],
-    "d": 114,
-    "p": "locandine-cinema/dio-ride.jpg",
-    "x": "Nel cuore del ‘600, Frate Leopoldo da Casamacchia racconta il Vangelo con una gioia e una libertà mai viste prima. Mentre la Chiesa parla in latino, lui parla alla gente di un Dio vicino, capace di portare sollievo, speranza e persino di ri",
-    "c": [
-     {
-      "n": "Cinema San Siro",
-      "o": [
-       {
-        "h": "15:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.acecliguria.it/?page_id=801"
        }
       ]
      }
@@ -1291,6 +1367,32 @@
     ]
    },
    {
+    "t": "I racconti del giardino incantato",
+    "g": [
+     "Animazione",
+     "Dramma",
+     "Famiglia",
+     "Fantasy",
+     "Commedia"
+    ],
+    "d": 70,
+    "p": "locandine-cinema/i-racconti-del-giardino-incantato.jpg",
+    "x": "",
+    "c": [
+     {
+      "n": "Club Amici del Cinema",
+      "o": [
+       {
+        "h": "15:30",
+        "l": "IT",
+        "f": "",
+        "u": "http://www.clubamicidelcinema.it/"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "t": "Il corsetto",
     "g": [
      "Animazione",
@@ -1315,44 +1417,24 @@
     ]
    },
    {
-    "t": "Mary Anning - Cacciatrice di fossili",
+    "t": "Minotaur",
     "g": [
-     "Animazione",
-     "Famiglia",
-     "Avventura"
+     "Dramma",
+     "Crime",
+     "Thriller"
     ],
-    "d": 70,
-    "p": "locandine-cinema/mary-anning-cacciatrice-di-fossili.jpg",
-    "x": "A 12 anni, Mary è un’adolescente determinata e curiosa, trascorre le sue giornate intenta a esplorare la costa alla ricerca di fossili, quelle strane pietre provenienti da un’altra epoca. È convinta che se riuscirà a svelare il segreto di u",
-    "c": [
-     {
-      "n": "Filmclub",
-      "o": [
-       {
-        "h": "10:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://carignano.ccgenova.18tickets.it/film/110492/2ae428ca-2976-4375-b2ce-babc95b26dbd#theater-init"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Mary Anning - Cacciatrice di Fossili",
-    "g": [],
-    "d": 0,
-    "p": "",
+    "d": 135,
+    "p": "locandine-cinema/minotaur.jpg",
     "x": "",
     "c": [
      {
-      "n": "Filmclub",
+      "n": "Cineclub Nickelodeon",
       "o": [
        {
-        "h": "17:15",
+        "h": "18:30",
         "l": "IT",
         "f": "",
-        "u": "https://carignano.ccgenova.18tickets.it/film/110525/c26cf6a1-9310-438e-81b1-571d86e2ce9c#theater-init"
+        "u": "https://www.liveticket.it/evento.aspx?Id=722937"
        }
       ]
      }
@@ -1926,6 +2008,20 @@
    "d": "18 Gennaio 2027",
    "src": "gog",
    "img": ""
+  },
+  {
+   "a": "Sotto spirito",
+   "t": "Foyer Teatro Ivo Chiesa",
+   "v": "Teatro Nazionale di Genova",
+   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/sotto-spirito.htm",
+   "s": "2027-01-18",
+   "e": "2027-01-31",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "18 - 31 Gennaio 2027",
+   "src": "nazionale",
+   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/738.jpg?NC=288387"
   },
   {
    "a": "L'ultimo nastro di Krapp di Samuel Beckett / Press conference di Harold Pinter",
