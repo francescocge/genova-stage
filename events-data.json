@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 75,
-   "data": "2026-12-17"
+   "data": "2026-12-18"
   },
   "nazionale": {
    "ok": true,
    "n": 94,
-   "data": "2026-12-17"
+   "data": "2026-12-18"
   },
   "carlofelice": {
    "ok": true,
    "n": 19,
-   "data": "2026-12-17"
+   "data": "2026-12-18"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-17"
+   "data": "2026-12-18"
   }
  },
  "cinema": {
@@ -188,6 +188,199 @@
       ]
      },
      {
+      "n": "Cinema Odeon",
+      "o": [
+       {
+        "h": "15:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/107621/6013ec71-636d-45c8-8dd6-96df16620f10#theater-init"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/107621/750d3cde-2a7b-4393-a89f-5163af371883#theater-init"
+       },
+       {
+        "h": "21:30",
+        "l": "VOS",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/107918/12df4371-0b47-4bbc-9479-f1fd524e665e#theater-init"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Nella gioia e nel dolore",
+    "g": [
+     "Dramma"
+    ],
+    "d": 136,
+    "p": "locandine-cinema/nella-gioia-e-nel-dolore.jpg",
+    "x": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passio",
+    "c": [
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "09:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "15:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "18:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "21:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "11:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60190"
+       },
+       {
+        "h": "14:25",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60260"
+       },
+       {
+        "h": "18:35",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60192"
+       },
+       {
+        "h": "21:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60215"
+       }
+      ]
+     },
+     {
+      "n": "Cinema San Pietro",
+      "o": [
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://sanpietro.ccgenova.18tickets.it/film/110360/9c9ae0d0-b898-4df1-ab6d-186a8108044c#theater-init"
+       },
+       {
+        "h": "21:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://sanpietro.ccgenova.18tickets.it/film/110360/4a4f45ba-00de-481d-87a9-bf2e34025fac#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Sivori",
+      "o": [
+       {
+        "h": "10:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://sivori.ccgenova.18tickets.it/film/110361/3a4d96be-1e62-4a9e-a25a-0b184946b1f0#theater-init"
+       },
+       {
+        "h": "15:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://sivori.ccgenova.18tickets.it/film/110360/f474d230-94f8-42e9-8304-fc37f278f835#theater-init"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://sivori.ccgenova.18tickets.it/film/110360/e712988b-fde9-4949-88ed-43839692dc8b#theater-init"
+       },
+       {
+        "h": "21:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://sivori.ccgenova.18tickets.it/film/110360/e3de315b-3a44-4a6c-b2a4-c5be9d597389#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Albatros",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11725_nella-gioia-e-nel-do"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11725_nella-gioia-e-nel-do"
+       },
+       {
+        "h": "21:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11725_nella-gioia-e-nel-do"
+       }
+      ]
+     },
+     {
+      "n": "Cinema City",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://city.ccgenova.18tickets.it/film/110360/d798b621-5006-4f4c-9b6e-82d2a1c326f1#theater-init"
+       },
+       {
+        "h": "18:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://city.ccgenova.18tickets.it/film/110360/3efff3c5-4e44-4b13-83b7-cd5b5d70d863#theater-init"
+       },
+       {
+        "h": "21:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://city.ccgenova.18tickets.it/film/110360/98162d46-d13b-47bc-8f64-3efd6e7f2ab1#theater-init"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Avengers: Doomsday",
+    "g": [],
+    "d": 0,
+    "p": "",
+    "x": "",
+    "c": [
+     {
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
@@ -303,190 +496,6 @@
         "l": "IT",
         "f": "",
         "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60170"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Odeon",
-      "o": [
-       {
-        "h": "15:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/107621/6013ec71-636d-45c8-8dd6-96df16620f10#theater-init"
-       },
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/107621/750d3cde-2a7b-4393-a89f-5163af371883#theater-init"
-       },
-       {
-        "h": "21:30",
-        "l": "VOS",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/107918/12df4371-0b47-4bbc-9479-f1fd524e665e#theater-init"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Nella gioia e nel dolore",
-    "g": [
-     "Dramma"
-    ],
-    "d": 136,
-    "p": "locandine-cinema/nella-gioia-e-nel-dolore.jpg",
-    "x": "Adriana Parigi è una diva del cinema, celebrata e amata non solo nel pubblico ma anche nel privato. Ha un gruppo di amici con cui ha un rapporto profondo, un matrimonio che nel tempo si è trasformato e un amore nascosto, sfuggente ma passio",
-    "c": [
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "11:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60190"
-       },
-       {
-        "h": "14:25",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60260"
-       },
-       {
-        "h": "18:35",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60192"
-       },
-       {
-        "h": "21:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60215"
-       }
-      ]
-     },
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "09:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "15:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "18:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "21:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Sivori",
-      "o": [
-       {
-        "h": "10:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://sivori.ccgenova.18tickets.it/film/110361/3a4d96be-1e62-4a9e-a25a-0b184946b1f0#theater-init"
-       },
-       {
-        "h": "15:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://sivori.ccgenova.18tickets.it/film/110360/f474d230-94f8-42e9-8304-fc37f278f835#theater-init"
-       },
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://sivori.ccgenova.18tickets.it/film/110360/e712988b-fde9-4949-88ed-43839692dc8b#theater-init"
-       },
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://sivori.ccgenova.18tickets.it/film/110360/e3de315b-3a44-4a6c-b2a4-c5be9d597389#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Albatros",
-      "o": [
-       {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11725_nella-gioia-e-nel-do"
-       },
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11725_nella-gioia-e-nel-do"
-       },
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11725_nella-gioia-e-nel-do"
-       }
-      ]
-     },
-     {
-      "n": "Cinema City",
-      "o": [
-       {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://city.ccgenova.18tickets.it/film/110360/d798b621-5006-4f4c-9b6e-82d2a1c326f1#theater-init"
-       },
-       {
-        "h": "18:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://city.ccgenova.18tickets.it/film/110360/3efff3c5-4e44-4b13-83b7-cd5b5d70d863#theater-init"
-       },
-       {
-        "h": "21:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://city.ccgenova.18tickets.it/film/110360/98162d46-d13b-47bc-8f64-3efd6e7f2ab1#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "Cinema San Pietro",
-      "o": [
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://sanpietro.ccgenova.18tickets.it/film/110360/9c9ae0d0-b898-4df1-ab6d-186a8108044c#theater-init"
-       },
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://sanpietro.ccgenova.18tickets.it/film/110360/4a4f45ba-00de-481d-87a9-bf2e34025fac#theater-init"
        }
       ]
      }
@@ -639,27 +648,10 @@
     "x": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da s",
     "c": [
      {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "16:35",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60261"
-       }
-      ]
-     },
-     {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
         "h": "14:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "19:00",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
@@ -709,6 +701,17 @@
         "l": "IT",
         "f": "",
         "u": "https://ariston.ccgenova.18tickets.it/film/106466/4c1f96fb-6e35-416e-b3bf-0500bf07cd59#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "16:35",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60261"
        }
       ]
      },
@@ -791,23 +794,6 @@
     "x": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
     "c": [
      {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "11:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60212"
-       },
-       {
-        "h": "13:35",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60236"
-       }
-      ]
-     },
-     {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
@@ -821,6 +807,23 @@
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "11:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60212"
+       },
+       {
+        "h": "13:35",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60236"
        }
       ]
      }
@@ -1520,20 +1523,6 @@
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/733.jpg?NC=288385"
   },
   {
-   "a": "Alessandro Cattelan",
-   "t": "Benvenuto nell’Ai!",
-   "v": "Politeama Genovese",
-   "u": "https://www.politeamagenovese.it/2026/07/27/alessandro-cattelan/",
-   "s": "2026-12-15",
-   "e": "2026-12-15",
-   "c": "teatro",
-   "k": "Spettacolo",
-   "p": "78,20/63,25/51,75",
-   "d": "15 Dicembre 2026",
-   "src": "politeama",
-   "img": ""
-  },
-  {
    "a": "Assassinio sull’Orient Express",
    "t": "",
    "v": "Politeama Genovese",
@@ -1728,6 +1717,20 @@
    "d": "23 Dicembre 2026",
    "src": "carlofelice",
    "img": ""
+  },
+  {
+   "a": "Free Shots - Swingin&#039; La Claque - (opening: Madame Belleville)",
+   "t": "",
+   "v": "Teatro della Tosse",
+   "u": "https://teatrodellatosse.it/eventi/free-shots-swingin-la-claque-opening-woody-gipsy-band.htm",
+   "s": "2026-12-23",
+   "e": "2026-12-23",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "23 Dicembre 2026",
+   "src": "tosse",
+   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/447.jpg?NC=1796397611"
   },
   {
    "a": "Free Shots - Swingin&#039; La Claque - (opening: Woody Gipsy Band)",
