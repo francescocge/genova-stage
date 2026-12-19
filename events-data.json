@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 75,
-   "data": "2026-12-18"
+   "data": "2026-12-19"
   },
   "nazionale": {
    "ok": true,
    "n": 94,
-   "data": "2026-12-18"
+   "data": "2026-12-19"
   },
   "carlofelice": {
    "ok": true,
    "n": 19,
-   "data": "2026-12-18"
+   "data": "2026-12-19"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-18"
+   "data": "2026-12-19"
   }
  },
  "cinema": {
@@ -184,6 +184,155 @@
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "10:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/59679"
+       },
+       {
+        "h": "10:20",
+        "l": "VOS",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60436"
+       },
+       {
+        "h": "11:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58971"
+       },
+       {
+        "h": "12:25",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60167"
+       },
+       {
+        "h": "12:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60442"
+       },
+       {
+        "h": "13:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60213"
+       },
+       {
+        "h": "13:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58949"
+       },
+       {
+        "h": "14:40",
+        "l": "VOS",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58972"
+       },
+       {
+        "h": "15:05",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60191"
+       },
+       {
+        "h": "15:55",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60168"
+       },
+       {
+        "h": "16:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60458"
+       },
+       {
+        "h": "17:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60237"
+       },
+       {
+        "h": "17:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58950"
+       },
+       {
+        "h": "17:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60214"
+       },
+       {
+        "h": "18:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58973"
+       },
+       {
+        "h": "19:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60259"
+       },
+       {
+        "h": "19:25",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60169"
+       },
+       {
+        "h": "20:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60444"
+       },
+       {
+        "h": "20:15",
+        "l": "VOS",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60438"
+       },
+       {
+        "h": "20:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60238"
+       },
+       {
+        "h": "21:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58951"
+       },
+       {
+        "h": "21:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60193"
+       },
+       {
+        "h": "22:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58974"
+       },
+       {
+        "h": "22:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60170"
        }
       ]
      },
@@ -374,134 +523,6 @@
     ]
    },
    {
-    "t": "Avengers: Doomsday",
-    "g": [],
-    "d": 0,
-    "p": "",
-    "x": "",
-    "c": [
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "10:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/59679"
-       },
-       {
-        "h": "11:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58971"
-       },
-       {
-        "h": "12:25",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60167"
-       },
-       {
-        "h": "13:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60213"
-       },
-       {
-        "h": "13:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58949"
-       },
-       {
-        "h": "14:40",
-        "l": "VOS",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58972"
-       },
-       {
-        "h": "15:05",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60191"
-       },
-       {
-        "h": "15:55",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60168"
-       },
-       {
-        "h": "17:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60237"
-       },
-       {
-        "h": "17:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58950"
-       },
-       {
-        "h": "17:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60214"
-       },
-       {
-        "h": "18:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58973"
-       },
-       {
-        "h": "19:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60259"
-       },
-       {
-        "h": "19:25",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60169"
-       },
-       {
-        "h": "20:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60238"
-       },
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58951"
-       },
-       {
-        "h": "21:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60193"
-       },
-       {
-        "h": "22:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58974"
-       },
-       {
-        "h": "22:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60170"
-       }
-      ]
-     }
-    ]
-   },
-   {
     "t": "Dune - Parte tre",
     "g": [
      "Fantascienza",
@@ -592,6 +613,12 @@
         "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/59266"
        },
        {
+        "h": "16:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60439"
+       },
+       {
         "h": "18:00",
         "l": "IT",
         "f": "",
@@ -648,13 +675,19 @@
     "x": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da s",
     "c": [
      {
-      "n": "UCI Cinemas Fiumara",
+      "n": "The Space Cinema Porto Antico",
       "o": [
        {
-        "h": "14:10",
+        "h": "14:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60440"
+       },
+       {
+        "h": "16:35",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60261"
        }
       ]
      },
@@ -705,13 +738,13 @@
       ]
      },
      {
-      "n": "The Space Cinema Porto Antico",
+      "n": "UCI Cinemas Fiumara",
       "o": [
        {
-        "h": "16:35",
+        "h": "14:10",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60261"
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      },
@@ -739,6 +772,23 @@
     "x": "",
     "c": [
      {
+      "n": "Cinema Albatros",
+      "o": [
+       {
+        "h": "15:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11620_i-swear-pi-forte-di"
+       },
+       {
+        "h": "19:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/11620_i-swear-pi-forte-di"
+       }
+      ]
+     },
+     {
       "n": "Cinema Ariston",
       "o": [
        {
@@ -758,23 +808,6 @@
         "l": "VOS",
         "f": "",
         "u": "https://ariston.ccgenova.18tickets.it/film/108215/beb061aa-27cb-4b4e-ba72-6255e00b348e#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Albatros",
-      "o": [
-       {
-        "h": "15:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11620_i-swear-pi-forte-di"
-       },
-       {
-        "h": "19:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11620_i-swear-pi-forte-di"
        }
       ]
      }
@@ -932,17 +965,6 @@
     "x": "Nel cuore del ‘600, Frate Leopoldo da Casamacchia racconta il Vangelo con una gioia e una libertà mai viste prima. Mentre la Chiesa parla in latino, lui parla alla gente di un Dio vicino, capace di portare sollievo, speranza e persino di ri",
     "c": [
      {
-      "n": "Cineclub Nickelodeon",
-      "o": [
-       {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.liveticket.it/evento.aspx?Id=722934"
-       }
-      ]
-     },
-     {
       "n": "Club Amici del Cinema",
       "o": [
        {
@@ -950,6 +972,17 @@
         "l": "IT",
         "f": "",
         "u": "http://www.clubamicidelcinema.it/"
+       }
+      ]
+     },
+     {
+      "n": "Cineclub Nickelodeon",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.liveticket.it/evento.aspx?Id=722934"
        }
       ]
      },
@@ -1773,6 +1806,20 @@
    "d": "26 - 27 Dicembre 2026",
    "src": "politeama",
    "img": ""
+  },
+  {
+   "a": "Commencer à exister - Circumnavigando Festival",
+   "t": "",
+   "v": "Teatro della Tosse",
+   "u": "https://teatrodellatosse.it/eventi/commencer-exister.htm",
+   "s": "2026-12-26",
+   "e": "2026-12-26",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "26 Dicembre 2026",
+   "src": "tosse",
+   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/434.jpg?NC=1793983093"
   },
   {
    "a": "Lento e violento",
