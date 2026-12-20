@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 75,
-   "data": "2026-12-19"
+   "data": "2026-12-20"
   },
   "nazionale": {
    "ok": true,
    "n": 94,
-   "data": "2026-12-19"
+   "data": "2026-12-20"
   },
   "carlofelice": {
    "ok": true,
    "n": 19,
-   "data": "2026-12-19"
+   "data": "2026-12-20"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-19"
+   "data": "2026-12-20"
   }
  },
  "cinema": {
@@ -41,12 +41,6 @@
      {
       "n": "UCI Cinemas Fiumara",
       "o": [
-       {
-        "h": "00:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
        {
         "h": "09:40",
         "l": "IT",
@@ -392,56 +386,16 @@
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
+        "h": "18:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
         "h": "21:30",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "11:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60190"
-       },
-       {
-        "h": "14:25",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60260"
-       },
-       {
-        "h": "18:35",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60192"
-       },
-       {
-        "h": "21:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60215"
-       }
-      ]
-     },
-     {
-      "n": "Cinema San Pietro",
-      "o": [
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://sanpietro.ccgenova.18tickets.it/film/110360/9c9ae0d0-b898-4df1-ab6d-186a8108044c#theater-init"
-       },
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://sanpietro.ccgenova.18tickets.it/film/110360/4a4f45ba-00de-481d-87a9-bf2e34025fac#theater-init"
        }
       ]
      },
@@ -471,6 +425,35 @@
         "l": "IT",
         "f": "",
         "u": "https://sivori.ccgenova.18tickets.it/film/110360/e3de315b-3a44-4a6c-b2a4-c5be9d597389#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "11:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60190"
+       },
+       {
+        "h": "14:25",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60260"
+       },
+       {
+        "h": "18:35",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60192"
+       },
+       {
+        "h": "21:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60215"
        }
       ]
      },
@@ -517,6 +500,23 @@
         "l": "IT",
         "f": "",
         "u": "https://city.ccgenova.18tickets.it/film/110360/98162d46-d13b-47bc-8f64-3efd6e7f2ab1#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "Cinema San Pietro",
+      "o": [
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://sanpietro.ccgenova.18tickets.it/film/110360/9c9ae0d0-b898-4df1-ab6d-186a8108044c#theater-init"
+       },
+       {
+        "h": "21:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://sanpietro.ccgenova.18tickets.it/film/110360/4a4f45ba-00de-481d-87a9-bf2e34025fac#theater-init"
        }
       ]
      }
@@ -629,12 +629,6 @@
         "l": "IT",
         "f": "",
         "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/59268"
-       },
-       {
-        "h": "22:25",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60262"
        }
       ]
      },
@@ -692,6 +686,28 @@
       ]
      },
      {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "14:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "Cinema San Pietro",
+      "o": [
+       {
+        "h": "15:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://sanpietro.ccgenova.18tickets.it/film/106466/18ab5c80-c857-42fb-b9bf-e2b6812012e3#theater-init"
+       }
+      ]
+     },
+     {
       "n": "Cinema Corallo",
       "o": [
        {
@@ -734,28 +750,6 @@
         "l": "IT",
         "f": "",
         "u": "https://ariston.ccgenova.18tickets.it/film/106466/4c1f96fb-6e35-416e-b3bf-0500bf07cd59#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "14:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
-      "n": "Cinema San Pietro",
-      "o": [
-       {
-        "h": "15:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://sanpietro.ccgenova.18tickets.it/film/106466/18ab5c80-c857-42fb-b9bf-e2b6812012e3#theater-init"
        }
       ]
      }
@@ -965,13 +959,13 @@
     "x": "Nel cuore del ‘600, Frate Leopoldo da Casamacchia racconta il Vangelo con una gioia e una libertà mai viste prima. Mentre la Chiesa parla in latino, lui parla alla gente di un Dio vicino, capace di portare sollievo, speranza e persino di ri",
     "c": [
      {
-      "n": "Club Amici del Cinema",
+      "n": "Cinema San Siro",
       "o": [
        {
-        "h": "18:30",
+        "h": "15:30",
         "l": "IT",
         "f": "",
-        "u": "http://www.clubamicidelcinema.it/"
+        "u": "https://www.acecliguria.it/?page_id=801"
        }
       ]
      },
@@ -982,18 +976,18 @@
         "h": "16:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.liveticket.it/evento.aspx?Id=722934"
+        "u": "https://www.liveticket.it/evento.aspx?Id=722934&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcineclubnickelodeon"
        }
       ]
      },
      {
-      "n": "Cinema San Siro",
+      "n": "Club Amici del Cinema",
       "o": [
        {
-        "h": "15:30",
+        "h": "18:30",
         "l": "IT",
         "f": "",
-        "u": "https://www.acecliguria.it/?page_id=801"
+        "u": "http://www.clubamicidelcinema.it/"
        }
       ]
      }
@@ -1029,46 +1023,6 @@
         "l": "VOS",
         "f": "",
         "u": "https://city.ccgenova.18tickets.it/film/108182/ee14cf17-4ab2-45ed-8cb9-18f741bceb1c#theater-init"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Scrooge e gli spiriti del Natale",
-    "g": [
-     "Fantasy",
-     "Commedia"
-    ],
-    "d": 120,
-    "p": "locandine-cinema/scrooge-e-gli-spiriti-del-natale.jpg",
-    "x": "",
-    "c": [
-     {
-      "n": "Cinema Odeon",
-      "o": [
-       {
-        "h": "18:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/99998/bcb19f43-2eb3-497d-a50c-e124b10fcdae#theater-init"
-       },
-       {
-        "h": "21:15",
-        "l": "VOS",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/100031/42e8adbe-25c1-41ec-858f-5f142e339e1b#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "00:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      }
@@ -1241,6 +1195,35 @@
     ]
    },
    {
+    "t": "Scrooge e gli spiriti del Natale",
+    "g": [
+     "Fantasy",
+     "Commedia"
+    ],
+    "d": 120,
+    "p": "locandine-cinema/scrooge-e-gli-spiriti-del-natale.jpg",
+    "x": "",
+    "c": [
+     {
+      "n": "Cinema Odeon",
+      "o": [
+       {
+        "h": "18:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/99998/bcb19f43-2eb3-497d-a50c-e124b10fcdae#theater-init"
+       },
+       {
+        "h": "21:15",
+        "l": "VOS",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/100031/42e8adbe-25c1-41ec-858f-5f142e339e1b#theater-init"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "t": "Arrivederci in Francia",
     "g": [
      "Commedia",
@@ -1259,30 +1242,6 @@
         "l": "VOS",
         "f": "",
         "u": "https://sivori.ccgenova.18tickets.it/film/110427/17c55075-399a-4cf7-a7e4-d20a2f4e4ec2#theater-init"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Buddy",
-    "g": [
-     "Horror",
-     "Commedia",
-     "Fantasy"
-    ],
-    "d": 96,
-    "p": "locandine-cinema/buddy.jpg",
-    "x": "Un gruppo di bambini affetti da amnesia rimane intrappolato in uno show televisivo per ragazzi degli anni '90. Lo spettacolo si trasforma rapidamente in un terrificante incubo, costringendo i partecipanti a trovare un modo per sfuggire alla",
-    "c": [
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "01:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      }
@@ -1329,29 +1288,6 @@
         "l": "IT",
         "f": "",
         "u": "https://carignano.ccgenova.18tickets.it/film/104189/def64dff-ab38-47ec-85cb-a10aefa75ee5#theater-init"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Exit 8",
-    "g": [
-     "Horror",
-     "Mistero"
-    ],
-    "d": 95,
-    "p": "locandine-cinema/exit-8.jpg",
-    "x": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immedi",
-    "c": [
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "00:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      }
@@ -1568,20 +1504,6 @@
    "d": "17 - 19 Dicembre 2026",
    "src": "politeama",
    "img": ""
-  },
-  {
-   "a": "Dria Trio - Hanami: Another Melodies",
-   "t": "",
-   "v": "Teatro della Tosse",
-   "u": "https://teatrodellatosse.it/eventi/dria-trio.htm",
-   "s": "2026-12-17",
-   "e": "2026-12-17",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "17 Dicembre 2026",
-   "src": "tosse",
-   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/446.jpg?NC=1796312671"
   },
   {
    "a": "Il berretto a sonagli",
@@ -1850,6 +1772,20 @@
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/657.jpg?NC=162564"
   },
   {
+   "a": "Seuil - Circumnavigando Festival",
+   "t": "",
+   "v": "Teatro della Tosse",
+   "u": "https://teatrodellatosse.it/eventi/seuil.htm",
+   "s": "2026-12-29",
+   "e": "2026-12-29",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "29 Dicembre 2026",
+   "src": "tosse",
+   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/433.jpg?NC=1793982612"
+  },
+  {
    "a": "Le Dieu du carnage",
    "t": "Teatro Eleonora Duse",
    "v": "Teatro Nazionale di Genova",
@@ -1920,6 +1856,20 @@
    "img": ""
   },
   {
+   "a": "La bella mai addormentata - Liberamente ispirato a La bella addormentata di C. Perrault con musiche di Čajkovskij",
+   "t": "",
+   "v": "Teatro della Tosse",
+   "u": "https://teatrodellatosse.it/eventi/la-bella-mai-addormentata.htm",
+   "s": "2027-01-06",
+   "e": "2027-01-06",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "6 Gennaio 2027",
+   "src": "tosse",
+   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/333.jpg?NC=1783609986"
+  },
+  {
    "a": "Oscar",
    "t": "Teatro Ivo Chiesa",
    "v": "Teatro Nazionale di Genova",
@@ -1976,6 +1926,20 @@
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/699.jpg?NC=116404"
   },
   {
+   "a": "Percuotendo, in cadenza - Giovanni Lindo Ferretti",
+   "t": "",
+   "v": "Teatro della Tosse",
+   "u": "https://teatrodellatosse.it/eventi/percuotendo-in-cadenza.htm",
+   "s": "2027-01-09",
+   "e": "2027-01-09",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "9 Gennaio 2027",
+   "src": "tosse",
+   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/418.jpg?NC=1791552566"
+  },
+  {
    "a": "Massimo Recalcati",
    "t": "Genitori oggi. Un mestiere impossibile",
    "v": "Politeama Genovese",
@@ -2030,6 +1994,20 @@
    "d": "15 - 16 Gennaio 2027",
    "src": "politeama",
    "img": ""
+  },
+  {
+   "a": "Provaci, Giacomina! - al Teatro del Ponente",
+   "t": "",
+   "v": "Teatro della Tosse",
+   "u": "https://teatrodellatosse.it/eventi/provaci-giacomina-ponente.htm",
+   "s": "2027-01-15",
+   "e": "2027-01-16",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "15 - 16 Gennaio 2027",
+   "src": "tosse",
+   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/354.jpg?NC=1789549539"
   },
   {
    "a": "Peace on earth",
@@ -2189,7 +2167,7 @@
    "a": "Arianna Porcelli Safonov",
    "t": "Odiario",
    "v": "Politeama Genovese",
-   "u": "https://www.politeamagenovese.it",
+   "u": "https://www.politeamagenovese.it/2026/07/01/arianna-porcelli-safonov/",
    "s": "2027-01-27",
    "e": "2027-01-27",
    "c": "teatro",
@@ -3710,6 +3688,34 @@
    "d": "14 - 16 Ottobre 2027",
    "src": "nazionale",
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/633.jpg?NC=226607"
+  },
+  {
+   "a": "2027 Antonio Albanese",
+   "t": "Personaggi",
+   "v": "Politeama Genovese",
+   "u": "https://www.politeamagenovese.it",
+   "s": "2027-10-20",
+   "e": "2027-10-20",
+   "c": "teatro",
+   "k": "Spettacolo",
+   "p": "",
+   "d": "20 Ottobre 2027",
+   "src": "politeama",
+   "img": ""
+  },
+  {
+   "a": "La classe",
+   "t": "Sala Mercato",
+   "v": "Teatro Nazionale di Genova",
+   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/la-classe.htm",
+   "s": "2027-10-20",
+   "e": "2027-10-20",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "20 Ottobre 2027",
+   "src": "nazionale",
+   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/598.jpg?NC=193197"
   }
  ]
 }
