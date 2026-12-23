@@ -4,27 +4,27 @@
  "fonti": {
   "politeama": {
    "ok": true,
-   "n": 75,
-   "data": "2026-12-22"
+   "n": 78,
+   "data": "2026-12-23"
   },
   "nazionale": {
    "ok": true,
    "n": 94,
-   "data": "2026-12-22"
+   "data": "2026-12-23"
   },
   "carlofelice": {
    "ok": true,
    "n": 19,
-   "data": "2026-12-22"
+   "data": "2026-12-23"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-22"
+   "data": "2026-12-23"
   }
  },
  "cinema": {
-  "data": "2026-12-23",
+  "data": "2026-12-26",
   "fonte": "CineMap",
   "films": [
    {
@@ -48,25 +48,7 @@
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "10:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "11:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "11:40",
-        "l": "VOS",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "12:20",
+        "h": "11:00",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
@@ -78,31 +60,13 @@
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "14:30",
+        "h": "15:00",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "14:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "15:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "16:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "16:50",
+        "h": "16:00",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
@@ -114,43 +78,19 @@
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "18:00",
+        "h": "18:30",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "18:20",
+        "h": "19:40",
         "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "19:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "20:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "20:40",
-        "l": "VOS",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
         "h": "21:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "21:50",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
@@ -173,136 +113,94 @@
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
-        "h": "11:00",
+        "h": "10:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58961"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60525"
        },
        {
-        "h": "11:40",
+        "h": "11:20",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60349"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60514"
        },
        {
-        "h": "12:55",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60323"
-       },
-       {
-        "h": "13:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60345"
-       },
-       {
-        "h": "13:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58942"
-       },
-       {
-        "h": "14:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60226"
-       },
-       {
-        "h": "14:40",
+        "h": "11:45",
         "l": "VOS",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58962"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60391"
+       },
+       {
+        "h": "12:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60520"
+       },
+       {
+        "h": "13:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60502"
+       },
+       {
+        "h": "14:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60501"
        },
        {
         "h": "15:10",
-        "l": "IT",
+        "l": "VOS",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60181"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60390"
        },
        {
-        "h": "15:50",
+        "h": "16:05",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60158"
-       },
-       {
-        "h": "16:25",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60249"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60492"
        },
        {
         "h": "17:20",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58943"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58995"
        },
        {
-        "h": "17:45",
+        "h": "18:50",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60227"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60396"
        },
        {
-        "h": "18:00",
+        "h": "19:30",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60347"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60508"
        },
        {
-        "h": "18:20",
+        "h": "20:20",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58963"
-       },
-       {
-        "h": "19:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60159"
-       },
-       {
-        "h": "20:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60205"
-       },
-       {
-        "h": "20:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60344"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60503"
        },
        {
         "h": "21:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58944"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58996"
        },
        {
-        "h": "21:20",
+        "h": "22:15",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60228"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60392"
        },
        {
-        "h": "21:45",
+        "h": "23:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60346"
-       },
-       {
-        "h": "22:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/58964"
-       },
-       {
-        "h": "22:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60160"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003467/60507"
        }
       ]
      },
@@ -313,63 +211,115 @@
         "h": "15:30",
         "l": "IT",
         "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/107621/7fbf06e8-0cbf-4d6b-b6dd-bdc129886288#theater-init"
+        "u": "https://odeon.ccgenova.18tickets.it/film/107621/5887e48d-bc00-4d2f-8d41-0715911d059d#theater-init"
        },
        {
         "h": "18:30",
         "l": "IT",
         "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/107621/bff81775-c230-41a2-8b78-1c6cb908c267#theater-init"
+        "u": "https://odeon.ccgenova.18tickets.it/film/107621/f2485921-159f-4f57-8654-29da24e466cf#theater-init"
        },
        {
         "h": "21:30",
         "l": "IT",
         "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/107621/d7ab54e2-146a-4a71-8502-ba019e6fea08#theater-init"
+        "u": "https://odeon.ccgenova.18tickets.it/film/107621/e7157ed6-3db8-41d0-a9f9-94285b780610#theater-init"
        }
       ]
      }
     ]
    },
    {
-    "t": "Dune - Parte tre",
+    "t": "Bentornati al Sud",
     "g": [
-     "Fantascienza",
-     "Avventura"
+     "Commedia"
     ],
-    "d": 140,
-    "p": "locandine-cinema/dune-parte-tre.jpg",
-    "x": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma ",
+    "d": 105,
+    "p": "",
+    "x": "Terzo film del franchise di Benvenuti al Sud",
     "c": [
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "00:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003799/60479"
+       },
+       {
+        "h": "10:05",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003799/60524"
+       },
+       {
+        "h": "13:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003799/60516"
+       },
+       {
+        "h": "14:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003799/60498"
+       },
+       {
+        "h": "16:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003799/60389"
+       },
+       {
+        "h": "19:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003799/59976"
+       },
+       {
+        "h": "20:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003799/60499"
+       },
+       {
+        "h": "21:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003799/60411"
+       },
+       {
+        "h": "23:05",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003799/60500"
+       }
+      ]
+     },
      {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
-        "h": "09:20",
-        "l": "IT",
-        "f": "IMAX",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "10:20",
+        "h": "00:40",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "11:20",
-        "l": "VOS",
+        "h": "10:30",
+        "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "13:10",
+        "h": "13:20",
         "l": "IT",
-        "f": "IMAX",
+        "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "14:00",
+        "h": "14:10",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
@@ -377,79 +327,20 @@
        {
         "h": "16:30",
         "l": "IT",
-        "f": "IMAX",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "17:40",
-        "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "20:20",
-        "l": "IT",
-        "f": "IMAX",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "21:00",
+        "h": "20:00",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "22:00",
+        "h": "22:40",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "23:40",
-        "l": "IT",
-        "f": "IMAX",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "11:05",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/59254"
-       },
-       {
-        "h": "14:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/59255"
-       },
-       {
-        "h": "17:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60343"
-       },
-       {
-        "h": "18:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/59256"
-       },
-       {
-        "h": "21:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/59257"
-       },
-       {
-        "h": "22:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60251"
        }
       ]
      },
@@ -457,22 +348,39 @@
       "n": "Cinema America",
       "o": [
        {
-        "h": "15:30",
+        "h": "16:00",
         "l": "IT",
         "f": "",
-        "u": "https://america.ccgenova.18tickets.it/film/107654/7913e5e0-81c0-49dc-bd17-8758a46c88e0#theater-init"
+        "u": "https://america.ccgenova.18tickets.it/film/111053/a74bc536-28e6-41f8-b345-0289e2deb4a5#theater-init"
        },
        {
-        "h": "18:30",
+        "h": "18:45",
         "l": "IT",
         "f": "",
-        "u": "https://america.ccgenova.18tickets.it/film/107654/cbfd59ba-d2e1-4838-9492-f7f679c57c29#theater-init"
+        "u": "https://america.ccgenova.18tickets.it/film/111053/00610041-687d-4c4c-beb9-ec395a6d2d85#theater-init"
        },
        {
-        "h": "21:30",
+        "h": "21:15",
         "l": "IT",
         "f": "",
-        "u": "https://america.ccgenova.18tickets.it/film/107654/3e377ad2-05b3-4570-b2cb-6bf461c3c59e#theater-init"
+        "u": "https://america.ccgenova.18tickets.it/film/111053/92302416-7730-452d-a428-b0a57be0ae75#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "Nuovo Cinema Palmaro",
+      "o": [
+       {
+        "h": "18:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/palmaro/titolo/578_bentornati-al-sud"
+       },
+       {
+        "h": "21:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/palmaro/titolo/578_bentornati-al-sud"
        }
       ]
      }
@@ -491,28 +399,34 @@
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
+        "h": "00:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60480"
+       },
+       {
         "h": "11:10",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60225"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60519"
        },
        {
-        "h": "16:50",
+        "h": "14:30",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60204"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60509"
        },
        {
-        "h": "18:35",
+        "h": "17:40",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60182"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60398"
        },
        {
-        "h": "21:45",
+        "h": "20:50",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60183"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60394"
        }
       ]
      },
@@ -520,25 +434,25 @@
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
-        "h": "09:10",
+        "h": "11:30",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "15:00",
+        "h": "14:50",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "18:10",
+        "h": "18:00",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "21:30",
+        "h": "21:10",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
@@ -552,19 +466,19 @@
         "h": "15:30",
         "l": "IT",
         "f": "",
-        "u": "https://sivori.ccgenova.18tickets.it/film/110360/d23e30aa-93c7-4260-b620-7598d839c82c#theater-init"
+        "u": "https://sivori.ccgenova.18tickets.it/film/110360/fcb5fcd9-7b06-4f7a-b273-cadc119d4ebe#theater-init"
        },
        {
-        "h": "18:30",
+        "h": "18:15",
         "l": "IT",
         "f": "",
-        "u": "https://sivori.ccgenova.18tickets.it/film/110360/6dc15229-a2ba-4eab-a8e2-99746678a40a#theater-init"
+        "u": "https://sivori.ccgenova.18tickets.it/film/110360/48ed761e-fd18-46fc-8f55-69b975ebbe28#theater-init"
        },
        {
-        "h": "21:15",
+        "h": "21:00",
         "l": "IT",
         "f": "",
-        "u": "https://sivori.ccgenova.18tickets.it/film/110360/9f200a49-e1ac-44fa-a9e4-688b4cd354a1#theater-init"
+        "u": "https://sivori.ccgenova.18tickets.it/film/110360/8fb40142-68e1-474d-9041-9600be2f0aeb#theater-init"
        }
       ]
      },
@@ -573,12 +487,6 @@
       "o": [
        {
         "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11725_nella-gioia-e-nel-do"
-       },
-       {
-        "h": "18:30",
         "l": "IT",
         "f": "",
         "u": "https://ticket.cinebot.it/albatros/titolo/11725_nella-gioia-e-nel-do"
@@ -598,19 +506,19 @@
         "h": "16:00",
         "l": "IT",
         "f": "",
-        "u": "https://city.ccgenova.18tickets.it/film/110360/fe375397-08d9-4948-945f-6a1ea275f4b2#theater-init"
+        "u": "https://city.ccgenova.18tickets.it/film/110360/0d401da7-8820-4dbc-953a-6bef8a473bbc#theater-init"
        },
        {
         "h": "18:45",
         "l": "IT",
         "f": "",
-        "u": "https://city.ccgenova.18tickets.it/film/110360/c363244f-ce8d-4141-8e7e-8904e170802c#theater-init"
+        "u": "https://city.ccgenova.18tickets.it/film/110360/c2a2d0aa-8daa-4c80-a5b1-bfeb5d7c608d#theater-init"
        },
        {
         "h": "21:30",
         "l": "IT",
         "f": "",
-        "u": "https://city.ccgenova.18tickets.it/film/110360/9d269905-241d-46b8-9f0a-f64679d87b29#theater-init"
+        "u": "https://city.ccgenova.18tickets.it/film/110360/d7c1badc-54f7-42c9-84b3-373c50342421#theater-init"
        }
       ]
      },
@@ -621,54 +529,53 @@
         "h": "21:00",
         "l": "IT",
         "f": "",
-        "u": "https://sanpietro.ccgenova.18tickets.it/film/110360/a1a342ba-d71d-4e06-bd5e-862c67703b92#theater-init"
+        "u": "https://sanpietro.ccgenova.18tickets.it/film/110360/ef262a95-73e6-4ec2-a437-a531a3a005f5#theater-init"
        }
       ]
      }
     ]
    },
    {
-    "t": "Succederà questa notte",
+    "t": "Salute!",
     "g": [
-     "Dramma",
-     "Romance",
      "Commedia"
     ],
-    "d": 103,
-    "p": "locandine-cinema/succedera-questa-notte.jpg",
-    "x": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da s",
+    "d": 97,
+    "p": "",
+    "x": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne. Una regione che forse non esiste dove si trova l’os",
     "c": [
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "14:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
      {
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
-        "h": "12:25",
+        "h": "10:10",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60180"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003800/60513"
        },
        {
-        "h": "15:15",
+        "h": "15:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60348"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003800/60511"
        },
        {
-        "h": "19:50",
+        "h": "17:30",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003495/60250"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003800/60388"
+       },
+       {
+        "h": "20:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003800/60395"
+       },
+       {
+        "h": "22:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003800/60512"
        }
       ]
      },
@@ -676,133 +583,51 @@
       "n": "Cinema Corallo",
       "o": [
        {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://corallo.ccgenova.18tickets.it/film/106466/6a451dea-8a7c-4fbd-88e8-2095f0cd41fc#theater-init"
-       },
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://corallo.ccgenova.18tickets.it/film/106466/57291559-4f6d-48db-a9ac-cbe714c7b613#theater-init"
-       },
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://corallo.ccgenova.18tickets.it/film/106466/629d0a88-1d80-4640-b8af-e19e51a2c0f5#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Ariston",
-      "o": [
-       {
-        "h": "16:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://ariston.ccgenova.18tickets.it/film/106466/f4c993a1-9d70-4b67-91db-5953529dd7b7#theater-init"
-       },
-       {
-        "h": "19:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ariston.ccgenova.18tickets.it/film/106466/a0dae7b0-ccf6-4b08-82cc-34925e0c9255#theater-init"
-       },
-       {
-        "h": "21:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://ariston.ccgenova.18tickets.it/film/106466/9783ea52-93d6-4aad-bfcf-35cc10df6d74#theater-init"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "La notte delle fragole",
-    "g": [
-     "Commedia"
-    ],
-    "d": 91,
-    "p": "locandine-cinema/la-notte-delle-fragole.jpg",
-    "x": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo ",
-    "c": [
-     {
-      "n": "Nuovo Cinema Palmaro",
-      "o": [
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://ticket.cinebot.it/palmaro/titolo/575_la-notte-delle-frago"
-       }
-      ]
-     },
-     {
-      "n": "Cinema America",
-      "o": [
-       {
         "h": "16:15",
         "l": "IT",
         "f": "",
-        "u": "https://america.ccgenova.18tickets.it/film/104156/c36c1cbd-2792-4802-ad7c-063a285f22be#theater-init"
+        "u": "https://corallo.ccgenova.18tickets.it/film/110987/5e2ede04-2674-46e1-9d0b-438f12fd8143#theater-init"
        },
        {
         "h": "18:30",
         "l": "IT",
         "f": "",
-        "u": "https://america.ccgenova.18tickets.it/film/104156/cae48f98-49ff-40ab-a307-e52d6f9f19af#theater-init"
+        "u": "https://corallo.ccgenova.18tickets.it/film/110987/893ab822-32ed-4205-92a1-2f0d2ade1c93#theater-init"
+       },
+       {
+        "h": "21:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://corallo.ccgenova.18tickets.it/film/110987/e91d37db-2e3b-443e-9c33-f9a30d92f33b#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Albatros",
+      "o": [
+       {
+        "h": "15:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/12103_salute"
+       },
+       {
+        "h": "16:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/12103_salute"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://ticket.cinebot.it/albatros/titolo/12103_salute"
        },
        {
         "h": "21:00",
         "l": "IT",
         "f": "",
-        "u": "https://america.ccgenova.18tickets.it/film/104156/e0eade54-c674-4588-af3a-25cb87fdacd6#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "14:25",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003833/60203"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Hexe - Il regno delle streghe",
-    "g": [
-     "Avventura",
-     "Animazione",
-     "Famiglia",
-     "Fantasy",
-     "Commedia"
-    ],
-    "d": 103,
-    "p": "locandine-cinema/hexe-il-regno-delle-streghe.jpg",
-    "x": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
-    "c": [
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "11:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60273"
-       },
-       {
-        "h": "13:05",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60157"
+        "u": "https://ticket.cinebot.it/albatros/titolo/12103_salute"
        }
       ]
      },
@@ -810,16 +635,291 @@
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
-        "h": "16:20",
+        "h": "00:30",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "18:45",
+        "h": "10:40",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "16:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "19:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "22:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "Cinema San Pietro",
+      "o": [
+       {
+        "h": "18:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://sanpietro.ccgenova.18tickets.it/film/110987/9a108eb1-1910-4ecd-9bf0-b082e466448f#theater-init"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Dune - Parte tre",
+    "g": [
+     "Fantascienza",
+     "Avventura"
+    ],
+    "d": 140,
+    "p": "locandine-cinema/dune-parte-tre.jpg",
+    "x": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma ",
+    "c": [
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "09:30",
+        "l": "IT",
+        "f": "IMAX",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "13:10",
+        "l": "IT",
+        "f": "IMAX",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "14:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "16:40",
+        "l": "IT",
+        "f": "IMAX",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "20:20",
+        "l": "IT",
+        "f": "IMAX",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "21:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "23:50",
+        "l": "IT",
+        "f": "IMAX",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "11:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60515"
+       },
+       {
+        "h": "13:25",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60521"
+       },
+       {
+        "h": "16:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60510"
+       },
+       {
+        "h": "18:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60397"
+       },
+       {
+        "h": "22:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60393"
+       },
+       {
+        "h": "23:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60522"
+       }
+      ]
+     },
+     {
+      "n": "Cinema America",
+      "o": [
+       {
+        "h": "15:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://america.ccgenova.18tickets.it/film/107654/be6e41e4-964b-4d05-bdbe-c4aea42e62f2#theater-init"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://america.ccgenova.18tickets.it/film/107654/651dfb68-e89a-403a-b72e-8be395dc9ff2#theater-init"
+       },
+       {
+        "h": "21:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://america.ccgenova.18tickets.it/film/107654/480582e5-62c0-4506-adb6-6366dbfaac79#theater-init"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Jumanji: Open World",
+    "g": [
+     "Avventura",
+     "Commedia",
+     "Fantasy"
+    ],
+    "d": 126,
+    "p": "locandine-cinema/jumanji-open-world.jpg",
+    "x": "",
+    "c": [
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "10:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60523"
+       },
+       {
+        "h": "12:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60494"
+       },
+       {
+        "h": "15:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60497"
+       },
+       {
+        "h": "17:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60493"
+       },
+       {
+        "h": "18:25",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60496"
+       },
+       {
+        "h": "21:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60495"
+       }
+      ]
+     },
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "10:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "13:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "14:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "17:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "19:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "22:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Odeon",
+      "o": [
+       {
+        "h": "15:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/111020/9efc5d2f-822c-4ad3-a4ee-e5ec7c5aa82b#theater-init"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/111020/bb3819f6-096a-484f-b641-24e525d08983#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "Cinema San Pietro",
+      "o": [
+       {
+        "h": "15:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://sanpietro.ccgenova.18tickets.it/film/111020/c4e925f3-ccd9-4972-8e72-dfa5d699bc52#theater-init"
        }
       ]
      }
@@ -842,19 +942,19 @@
         "h": "16:00",
         "l": "IT",
         "f": "",
-        "u": "https://ariston.ccgenova.18tickets.it/film/103496/a65cf82d-5eae-4e57-a34f-623fbdeb46a3#theater-init"
+        "u": "https://ariston.ccgenova.18tickets.it/film/103496/e4f2c5db-bc6e-4a32-8ebe-16977c6873d2#theater-init"
        },
        {
         "h": "18:30",
         "l": "IT",
         "f": "",
-        "u": "https://ariston.ccgenova.18tickets.it/film/103496/e9158053-15cb-44de-9f34-6150362fa622#theater-init"
+        "u": "https://ariston.ccgenova.18tickets.it/film/103496/53d88054-17a3-4069-9d7c-8b5d740bed85#theater-init"
        },
        {
         "h": "21:00",
         "l": "IT",
         "f": "",
-        "u": "https://ariston.ccgenova.18tickets.it/film/103496/3e11a4b1-b6ea-4e7d-b691-6fab53f8e116#theater-init"
+        "u": "https://ariston.ccgenova.18tickets.it/film/103496/68676542-7017-4a75-8fb8-ad41c5f97ee6#theater-init"
        }
       ]
      },
@@ -862,7 +962,7 @@
       "n": "Cinema Albatros",
       "o": [
        {
-        "h": "18:45",
+        "h": "18:15",
         "l": "IT",
         "f": "",
         "u": "https://ticket.cinebot.it/albatros/titolo/11620_i-swear-pi-forte-di"
@@ -872,64 +972,26 @@
     ]
    },
    {
-    "t": "L’Affaire Marie-Claire",
+    "t": "Hexe - Il regno delle streghe",
     "g": [
-     "Storia",
-     "Dramma"
-    ],
-    "d": 102,
-    "p": "locandine-cinema/laffaire-marie-claire.jpg",
-    "x": "",
-    "c": [
-     {
-      "n": "Cinema City",
-      "o": [
-       {
-        "h": "16:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://city.ccgenova.18tickets.it/film/108116/8f804db3-2a49-45a3-8ae1-b2c6caeaead5#theater-init"
-       },
-       {
-        "h": "19:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://city.ccgenova.18tickets.it/film/108116/3cad80e8-603a-41a4-b8ff-f607ff413760#theater-init"
-       },
-       {
-        "h": "21:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://city.ccgenova.18tickets.it/film/108116/05ab0e06-4dff-4d64-9ce6-bd8bde1a7ef0#theater-init"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Scrooge e gli spiriti del Natale",
-    "g": [
+     "Avventura",
+     "Animazione",
+     "Famiglia",
      "Fantasy",
      "Commedia"
     ],
-    "d": 120,
-    "p": "locandine-cinema/scrooge-e-gli-spiriti-del-natale.jpg",
-    "x": "",
+    "d": 103,
+    "p": "locandine-cinema/hexe-il-regno-delle-streghe.jpg",
+    "x": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
     "c": [
      {
-      "n": "Cinema Odeon",
+      "n": "The Space Cinema Porto Antico",
       "o": [
        {
-        "h": "18:45",
+        "h": "11:40",
         "l": "IT",
         "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/99998/7d8f82c7-3848-48ef-8dc9-8b9a157c18e7#theater-init"
-       },
-       {
-        "h": "21:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/99998/54aca52a-5909-494a-be3f-9a84775c2b20#theater-init"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60518"
        }
       ]
      },
@@ -937,10 +999,87 @@
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
-        "h": "23:30",
+        "h": "11:10",
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "13:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "La venere elettrica",
+    "g": [
+     "Dramma",
+     "Commedia"
+    ],
+    "d": 122,
+    "p": "locandine-cinema/la-venere-elettrica.jpg",
+    "x": "La storia è ambientata a Parigi nei ruggenti anni '20. Il protagonista è un pittore rimasto vedovo, Antoine, che non riesce più a dipingere dalla morte della moglie e fa disperare il suo gallerista, Armand. Quando incontra una sedicente med",
+    "c": [
+     {
+      "n": "Cinema Sivori",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://sivori.ccgenova.18tickets.it/film/111054/ce0ef000-cb8b-49a1-a794-0d4ceb7da863#theater-init"
+       },
+       {
+        "h": "18:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://sivori.ccgenova.18tickets.it/film/111054/83c10699-20d6-4b12-a3ec-429d5d3ef2d1#theater-init"
+       },
+       {
+        "h": "21:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://sivori.ccgenova.18tickets.it/film/111054/b9fd1b72-7799-43c7-83bc-979263bf3009#theater-init"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Succederà questa notte",
+    "g": [
+     "Dramma",
+     "Romance",
+     "Commedia"
+    ],
+    "d": 103,
+    "p": "locandine-cinema/succedera-questa-notte.jpg",
+    "x": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da s",
+    "c": [
+     {
+      "n": "Cinema Ariston",
+      "o": [
+       {
+        "h": "16:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://ariston.ccgenova.18tickets.it/film/106466/5c1899be-afa8-4ad5-af47-ea1b58122388#theater-init"
+       },
+       {
+        "h": "19:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://ariston.ccgenova.18tickets.it/film/106466/d05e3b68-05d4-44a0-846d-fa3073efd18a#theater-init"
+       },
+       {
+        "h": "21:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://ariston.ccgenova.18tickets.it/film/106466/1e5a28b5-f738-4a6e-9d4d-8b24639936b7#theater-init"
        }
       ]
      }
@@ -964,90 +1103,47 @@
         "h": "16:00",
         "l": "IT",
         "f": "",
-        "u": "https://corallo.ccgenova.18tickets.it/film/110393/14cb32c5-5d48-49a0-a30f-331abc015e6d#theater-init"
+        "u": "https://corallo.ccgenova.18tickets.it/film/110393/1dabe3f8-dad3-4ecd-ba4f-26ac0429d024#theater-init"
        },
        {
         "h": "18:30",
         "l": "IT",
         "f": "",
-        "u": "https://corallo.ccgenova.18tickets.it/film/110393/a814f753-ba00-465a-beee-d29e2b080b69#theater-init"
+        "u": "https://corallo.ccgenova.18tickets.it/film/110393/0f0c0a6d-4532-4c17-8bbe-60549f574c0f#theater-init"
        },
        {
-        "h": "21:15",
+        "h": "21:00",
         "l": "IT",
         "f": "",
-        "u": "https://corallo.ccgenova.18tickets.it/film/110393/f9c932a8-3409-4b41-85df-13a8c2578304#theater-init"
+        "u": "https://corallo.ccgenova.18tickets.it/film/110393/308b2d48-baf1-41f4-ae2f-3e4365018f9b#theater-init"
        }
       ]
      }
     ]
    },
    {
-    "t": "Wild Horse Nine",
+    "t": "Il fuoco che ti porti dentro",
     "g": [
-     "Commedia",
-     "Crime",
-     "Thriller"
+     "Dramma"
     ],
-    "d": 116,
-    "p": "locandine-cinema/wild-horse-nine.jpg",
-    "x": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
+    "d": 93,
+    "p": "locandine-cinema/il-fuoco-che-ti-porti-dentro.jpg",
+    "x": "Antonio, fuggito molti anni fa da Napoli, ha costruito a Milano una famiglia e una carriera di successo, lontano da sua madre Angela, una donna esagerata nel bene e nel male, irresistibile, antica e ostile come poche, che lo ha raggiunto pe",
     "c": [
      {
-      "n": "Cinema Sivori",
-      "o": [
-       {
-        "h": "16:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://sivori.ccgenova.18tickets.it/film/98414/181ad93d-85f2-4dda-ab34-3014285e47df#theater-init"
-       },
-       {
-        "h": "18:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://sivori.ccgenova.18tickets.it/film/98414/fec21056-682b-4c8b-8fd2-e74360590e80#theater-init"
-       },
-       {
-        "h": "21:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://sivori.ccgenova.18tickets.it/film/98414/ea86282e-4c69-4f1a-ac75-566cd9e63b9b#theater-init"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Hunger Games - L'alba sulla mietitura",
-    "g": [
-     "Fantascienza",
-     "Azione",
-     "Avventura"
-    ],
-    "d": 158,
-    "p": "locandine-cinema/hunger-games-l-alba-sulla-mietitura.jpg",
-    "x": "",
-    "c": [
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "12:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Odeon",
+      "n": "Club Amici del Cinema",
       "o": [
        {
         "h": "15:30",
         "l": "IT",
         "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/102044/a66368d7-a89c-4d45-b998-dd08521b1b48#theater-init"
+        "u": "http://www.clubamicidelcinema.it/"
+       },
+       {
+        "h": "21:00",
+        "l": "IT",
+        "f": "",
+        "u": "http://www.clubamicidelcinema.it/"
        }
       ]
      }
@@ -1066,53 +1162,109 @@
     "x": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata: quella che sembra una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Grazie alla sua vivida immaginazione, Walter si r",
     "c": [
      {
-      "n": "UCI Cinemas Fiumara",
+      "n": "The Space Cinema Porto Antico",
       "o": [
        {
-        "h": "10:00",
+        "h": "10:45",
         "l": "IT",
         "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003845/60517"
        }
       ]
      },
      {
-      "n": "The Space Cinema Porto Antico",
+      "n": "UCI Cinemas Fiumara",
       "o": [
        {
-        "h": "11:45",
+        "h": "09:50",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003845/60202"
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      }
     ]
    },
    {
-    "t": "L'estranea",
+    "t": "La notte delle fragole",
     "g": [
-     "Dramma",
-     "Thriller"
+     "Commedia"
     ],
-    "d": 115,
-    "p": "locandine-cinema/l-estranea.jpg",
-    "x": "La trama ruota attorno a una donna che si presenta all’improvviso a casa di sua figlia per raccontarle la verità sulla loro famiglia, segnata da un patto stretto molti anni prima con un’estranea. Un segreto custodito troppo a lungo, che ora",
+    "d": 91,
+    "p": "locandine-cinema/la-notte-delle-fragole.jpg",
+    "x": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo ",
     "c": [
      {
-      "n": "Cinema Albatros",
+      "n": "Cinema San Siro",
       "o": [
        {
-        "h": "16:30",
+        "h": "15:30",
         "l": "IT",
         "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11995_l-estranea"
+        "u": "https://www.acecliguria.it/?page_id=801"
        },
        {
         "h": "21:00",
         "l": "IT",
         "f": "",
-        "u": "https://ticket.cinebot.it/albatros/titolo/11995_l-estranea"
+        "u": "https://www.acecliguria.it/?page_id=801"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Scrooge e gli spiriti del Natale",
+    "g": [
+     "Fantasy",
+     "Commedia"
+    ],
+    "d": 120,
+    "p": "locandine-cinema/scrooge-e-gli-spiriti-del-natale.jpg",
+    "x": "",
+    "c": [
+     {
+      "n": "Cinema Odeon",
+      "o": [
+       {
+        "h": "21:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/99998/c14e0ee5-7c1c-4d65-9cd2-e3a3f64d5f48#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "Cinema San Siro",
+      "o": [
+       {
+        "h": "18:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.acecliguria.it/?page_id=801"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Club Kid",
+    "g": [
+     "Commedia",
+     "Dramma"
+    ],
+    "d": 122,
+    "p": "locandine-cinema/club-kid.jpg",
+    "x": "Diretto da Jordan Firstman",
+    "c": [
+     {
+      "n": "Cinema City",
+      "o": [
+       {
+        "h": "21:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://city.ccgenova.18tickets.it/film/106499/92b7d7a9-ed12-4cce-a33b-3da6e3352d8d#theater-init"
        }
       ]
      }
@@ -1134,30 +1286,7 @@
         "h": "18:45",
         "l": "IT",
         "f": "",
-        "u": "https://carignano.ccgenova.18tickets.it/film/104189/393c4a25-8163-49f3-9d50-f523ab3baf8b#theater-init"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Exit 8",
-    "g": [
-     "Horror",
-     "Mistero"
-    ],
-    "d": 95,
-    "p": "locandine-cinema/exit-8.jpg",
-    "x": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immedi",
-    "c": [
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "00:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+        "u": "https://carignano.ccgenova.18tickets.it/film/104189/11be227d-dd08-4465-a986-ec5deb97ab6e#theater-init"
        }
       ]
      }
@@ -1179,7 +1308,27 @@
         "h": "21:00",
         "l": "IT",
         "f": "",
-        "u": "https://carignano.ccgenova.18tickets.it/film/101945/8447c3ea-ac0d-4929-8715-6bd4cb3c2430#theater-init"
+        "u": "https://carignano.ccgenova.18tickets.it/film/101945/99fb5fdf-9769-45a1-8b9b-196ce35ee3a3#theater-init"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Fjord - Palma D'Oro Festival di Cannes",
+    "g": [],
+    "d": 0,
+    "p": "",
+    "x": "",
+    "c": [
+     {
+      "n": "Club Amici del Cinema",
+      "o": [
+       {
+        "h": "18:00",
+        "l": "IT",
+        "f": "",
+        "u": "http://www.clubamicidelcinema.it/"
        }
       ]
      }
@@ -1203,7 +1352,53 @@
         "h": "17:00",
         "l": "IT",
         "f": "",
-        "u": "https://carignano.ccgenova.18tickets.it/film/108149/3d99edcd-f46e-4869-94ea-f193d9f3a414#theater-init"
+        "u": "https://carignano.ccgenova.18tickets.it/film/108149/7d70a686-da6b-4cd3-ba56-656a61bac924#theater-init"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "King",
+    "g": [
+     "Azione",
+     "Thriller"
+    ],
+    "d": 197,
+    "p": "locandine-cinema/king.jpg",
+    "x": "",
+    "c": [
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "10:00",
+        "l": "VOS",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "L’Affaire Marie-Claire",
+    "g": [
+     "Storia",
+     "Dramma"
+    ],
+    "d": 102,
+    "p": "locandine-cinema/laffaire-marie-claire.jpg",
+    "x": "",
+    "c": [
+     {
+      "n": "Cinema City",
+      "o": [
+       {
+        "h": "16:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://city.ccgenova.18tickets.it/film/108116/cef5aa6d-79d9-4c02-a64f-272a3f698187#theater-init"
        }
       ]
      }
@@ -1227,31 +1422,30 @@
         "h": "15:30",
         "l": "IT",
         "f": "",
-        "u": "https://carignano.ccgenova.18tickets.it/film/110525/6864470e-6a32-4a2b-877b-f8b48e932768#theater-init"
+        "u": "https://carignano.ccgenova.18tickets.it/film/110525/20eac35b-5009-435d-b475-b01dfe7ebd78#theater-init"
        }
       ]
      }
     ]
    },
    {
-    "t": "Minotaur",
+    "t": "Spezie e bugie - La piccola cucina di Mehdi",
     "g": [
-     "Dramma",
-     "Crime",
-     "Thriller"
+     "Commedia",
+     "Dramma"
     ],
-    "d": 135,
-    "p": "locandine-cinema/minotaur.jpg",
-    "x": "",
+    "d": 104,
+    "p": "locandine-cinema/spezie-e-bugie-la-piccola-cucina-di-mehdi.jpg",
+    "x": "Mehdi ha due passioni: la cucina francese e la sua ragazza, Léa, francese purosangue. Lavorano entrambi in un bistrot parigino, dove Mehdi fa lo chef, molto apprezzato. Ma Mehdi vuole anche compiacere la mamma Fatima, davanti alla quale si ",
     "c": [
      {
-      "n": "Cineclub Nickelodeon",
+      "n": "Cinema City",
       "o": [
        {
-        "h": "21:15",
+        "h": "19:00",
         "l": "IT",
         "f": "",
-        "u": "https://www.liveticket.it/evento.aspx?Id=722938&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fcineclubnickelodeon"
+        "u": "https://city.ccgenova.18tickets.it/film/86371/ad2b9192-225f-4d61-bb79-60f5aac4e635#theater-init"
        }
       ]
      }
@@ -1273,34 +1467,6 @@
    "d": "20 Novembre 2026 - 29 Gennaio 2027",
    "src": "manuale",
    "img": ""
-  },
-  {
-   "a": "Il tempo e lo spazio. Viaggio nella storia del teatro",
-   "t": "Teatro Ivo Chiesa",
-   "v": "Teatro Nazionale di Genova",
-   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/il-tempo-e-lo-spazio-viaggio-nella-storia-del-teatro.htm",
-   "s": "2026-11-21",
-   "e": "2026-12-20",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "21 Novembre - 20 Dicembre 2026",
-   "src": "nazionale",
-   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/733.jpg?NC=288385"
-  },
-  {
-   "a": "Il berretto a sonagli",
-   "t": "Teatro Ivo Chiesa",
-   "v": "Teatro Nazionale di Genova",
-   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/il-berretto-a-sonagli.htm",
-   "s": "2026-12-17",
-   "e": "2026-12-20",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "17 - 20 Dicembre 2026",
-   "src": "nazionale",
-   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/615.jpg?NC=238990"
   },
   {
    "a": "Candlelight: Disney Canzoni d'Amore",
@@ -1528,7 +1694,7 @@
   },
   {
    "a": "Maurizio Lastrico",
-   "t": "",
+   "t": "Ho fatto bene a venire",
    "v": "Politeama Genovese",
    "u": "https://www.politeamagenovese.it/2026/07/01/maurizio-lastrico/",
    "s": "2026-12-31",
@@ -1556,7 +1722,7 @@
   },
   {
    "a": "Maurizio Lastrico",
-   "t": "",
+   "t": "Ho fatto bene a venire",
    "v": "Politeama Genovese",
    "u": "https://www.politeamagenovese.it/2026/07/01/maurizio-lastrico/",
    "s": "2027-01-02",
@@ -1936,7 +2102,7 @@
    "a": "Stefania Andreoli",
    "t": "La mente in scena",
    "v": "Politeama Genovese",
-   "u": "https://www.politeamagenovese.it",
+   "u": "https://www.politeamagenovese.it/2026/06/26/stefania-andreoli/",
    "s": "2027-01-29",
    "e": "2027-01-29",
    "c": "teatro",
@@ -2155,6 +2321,20 @@
    "d": "16 - 17 Febbraio 2027",
    "src": "nazionale",
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/621.jpg?NC=345652"
+  },
+  {
+   "a": "Radio Linetti Live Tour",
+   "t": "",
+   "v": "Politeama Genovese",
+   "u": "https://www.politeamagenovese.it/2026/12/18/radio-linetti-live/",
+   "s": "2027-02-16",
+   "e": "2027-02-16",
+   "c": "teatro",
+   "k": "Spettacolo",
+   "p": "",
+   "d": "16 Febbraio 2027",
+   "src": "politeama",
+   "img": ""
   },
   {
    "a": "Antonio Ornano",
@@ -3109,6 +3289,20 @@
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/671.jpg?NC=137134"
   },
   {
+   "a": "I Musici di Francesco Guccini",
+   "t": "",
+   "v": "Politeama Genovese",
+   "u": "https://www.politeamagenovese.it/2026/12/16/i-musici-di-francesco-guccini/",
+   "s": "2027-05-07",
+   "e": "2027-05-07",
+   "c": "teatro",
+   "k": "Spettacolo",
+   "p": "41,50/35/29",
+   "d": "7 Maggio 2027",
+   "src": "politeama",
+   "img": ""
+  },
+  {
    "a": "Ilya Gringolts e Peter Laul",
    "t": "Stagione GOG",
    "v": "Teatro Carlo Felice",
@@ -3485,6 +3679,34 @@
    "d": "22 Ottobre 2027",
    "src": "nazionale",
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/600.jpg?NC=98491"
+  },
+  {
+   "a": "Ci vediamo all’alba",
+   "t": "Teatro Eleonora Duse",
+   "v": "Teatro Nazionale di Genova",
+   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/ci-vediamo-all-alba.htm",
+   "s": "2027-10-23",
+   "e": "2027-10-31",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "23 - 31 Ottobre 2027",
+   "src": "nazionale",
+   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/579.jpg?NC=151114"
+  },
+  {
+   "a": "Memory | Oblivion",
+   "t": "Sala Mercato",
+   "v": "Teatro Nazionale di Genova",
+   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/memory-oblivion.htm",
+   "s": "2027-10-23",
+   "e": "2027-10-23",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "23 Ottobre 2027",
+   "src": "nazionale",
+   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/602.jpg?NC=188077"
   }
  ]
 }
