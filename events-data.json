@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 78,
-   "data": "2026-12-23"
+   "data": "2026-12-24"
   },
   "nazionale": {
    "ok": true,
    "n": 94,
-   "data": "2026-12-23"
+   "data": "2026-12-24"
   },
   "carlofelice": {
    "ok": true,
-   "n": 19,
-   "data": "2026-12-23"
+   "n": 18,
+   "data": "2026-12-24"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-23"
+   "data": "2026-12-24"
   }
  },
  "cinema": {
@@ -38,77 +38,6 @@
     "p": "locandine-cinema/avengers-doomsday.jpg",
     "x": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi ",
     "c": [
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "09:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "11:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "13:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "15:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "16:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "17:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "19:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "21:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "22:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "23:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
      {
       "n": "The Space Cinema Porto Antico",
       "o": [
@@ -205,6 +134,77 @@
       ]
      },
      {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "09:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "11:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "13:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "15:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "17:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "19:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "21:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "22:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "23:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
       "n": "Cinema Odeon",
       "o": [
        {
@@ -242,7 +242,7 @@
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
-        "h": "00:20",
+        "h": "00:15",
         "l": "IT",
         "f": "",
         "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003799/60479"
@@ -431,35 +431,6 @@
       ]
      },
      {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "11:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "14:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "18:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "21:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
       "n": "Cinema Sivori",
       "o": [
        {
@@ -530,6 +501,35 @@
         "l": "IT",
         "f": "",
         "u": "https://sanpietro.ccgenova.18tickets.it/film/110360/ef262a95-73e6-4ec2-a437-a531a3a005f5#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "11:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "14:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "18:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "21:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      }
@@ -690,6 +690,47 @@
     "x": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma ",
     "c": [
      {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "11:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60515"
+       },
+       {
+        "h": "13:25",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60521"
+       },
+       {
+        "h": "16:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60510"
+       },
+       {
+        "h": "18:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60397"
+       },
+       {
+        "h": "22:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60393"
+       },
+       {
+        "h": "23:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60522"
+       }
+      ]
+     },
+     {
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
@@ -733,47 +774,6 @@
         "l": "IT",
         "f": "IMAX",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "11:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60515"
-       },
-       {
-        "h": "13:25",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60521"
-       },
-       {
-        "h": "16:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60510"
-       },
-       {
-        "h": "18:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60397"
-       },
-       {
-        "h": "22:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60393"
-       },
-       {
-        "h": "23:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003598/60522"
        }
       ]
      },
@@ -882,6 +882,12 @@
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
+        "h": "18:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
         "h": "19:10",
         "l": "IT",
         "f": "",
@@ -920,6 +926,60 @@
         "l": "IT",
         "f": "",
         "u": "https://sanpietro.ccgenova.18tickets.it/film/111020/c4e925f3-ccd9-4972-8e72-dfa5d699bc52#theater-init"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "t": "Hexe - Il regno delle streghe",
+    "g": [
+     "Avventura",
+     "Animazione",
+     "Famiglia",
+     "Fantasy",
+     "Commedia"
+    ],
+    "d": 103,
+    "p": "locandine-cinema/hexe-il-regno-delle-streghe.jpg",
+    "x": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
+    "c": [
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "11:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60518"
+       }
+      ]
+     },
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "11:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "13:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "Cineclub Nickelodeon",
+      "o": [
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.liveticket.it/evento.aspx?Id=725113"
        }
       ]
      }
@@ -972,43 +1032,39 @@
     ]
    },
    {
-    "t": "Hexe - Il regno delle streghe",
+    "t": "La notte delle fragole",
     "g": [
-     "Avventura",
-     "Animazione",
-     "Famiglia",
-     "Fantasy",
      "Commedia"
     ],
-    "d": 103,
-    "p": "locandine-cinema/hexe-il-regno-delle-streghe.jpg",
-    "x": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
+    "d": 91,
+    "p": "locandine-cinema/la-notte-delle-fragole.jpg",
+    "x": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo ",
     "c": [
      {
-      "n": "The Space Cinema Porto Antico",
+      "n": "Cinema San Siro",
       "o": [
        {
-        "h": "11:40",
+        "h": "15:30",
         "l": "IT",
         "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60518"
+        "u": "https://www.acecliguria.it/?page_id=801"
+       },
+       {
+        "h": "21:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.acecliguria.it/?page_id=801"
        }
       ]
      },
      {
-      "n": "UCI Cinemas Fiumara",
+      "n": "Cineclub Nickelodeon",
       "o": [
        {
-        "h": "11:10",
+        "h": "21:15",
         "l": "IT",
         "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "13:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+        "u": "https://www.liveticket.it/evento.aspx?Id=725124"
        }
       ]
      }
@@ -1122,6 +1178,39 @@
     ]
    },
    {
+    "t": "Fjord",
+    "g": [
+     "Dramma"
+    ],
+    "d": 146,
+    "p": "locandine-cinema/fjord.jpg",
+    "x": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità ",
+    "c": [
+     {
+      "n": "Filmclub",
+      "o": [
+       {
+        "h": "21:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://carignano.ccgenova.18tickets.it/film/101945/99fb5fdf-9769-45a1-8b9b-196ce35ee3a3#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "Club Amici del Cinema",
+      "o": [
+       {
+        "h": "18:00",
+        "l": "IT",
+        "f": "",
+        "u": "http://www.clubamicidelcinema.it/"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "t": "Il fuoco che ti porti dentro",
     "g": [
      "Dramma"
@@ -1180,34 +1269,6 @@
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "La notte delle fragole",
-    "g": [
-     "Commedia"
-    ],
-    "d": 91,
-    "p": "locandine-cinema/la-notte-delle-fragole.jpg",
-    "x": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo ",
-    "c": [
-     {
-      "n": "Cinema San Siro",
-      "o": [
-       {
-        "h": "15:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.acecliguria.it/?page_id=801"
-       },
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.acecliguria.it/?page_id=801"
        }
       ]
      }
@@ -1287,48 +1348,6 @@
         "l": "IT",
         "f": "",
         "u": "https://carignano.ccgenova.18tickets.it/film/104189/11be227d-dd08-4465-a986-ec5deb97ab6e#theater-init"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Fjord",
-    "g": [
-     "Dramma"
-    ],
-    "d": 146,
-    "p": "locandine-cinema/fjord.jpg",
-    "x": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità ",
-    "c": [
-     {
-      "n": "Filmclub",
-      "o": [
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://carignano.ccgenova.18tickets.it/film/101945/99fb5fdf-9769-45a1-8b9b-196ce35ee3a3#theater-init"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "t": "Fjord - Palma D'Oro Festival di Cannes",
-    "g": [],
-    "d": 0,
-    "p": "",
-    "x": "",
-    "c": [
-     {
-      "n": "Club Amici del Cinema",
-      "o": [
-       {
-        "h": "18:00",
-        "l": "IT",
-        "f": "",
-        "u": "http://www.clubamicidelcinema.it/"
        }
       ]
      }
@@ -1450,6 +1469,30 @@
       ]
      }
     ]
+   },
+   {
+    "t": "Wild Horse Nine",
+    "g": [
+     "Commedia",
+     "Crime",
+     "Thriller"
+    ],
+    "d": 116,
+    "p": "locandine-cinema/wild-horse-nine.jpg",
+    "x": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
+    "c": [
+     {
+      "n": "Cineclub Nickelodeon",
+      "o": [
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.liveticket.it/evento.aspx?Id=725118"
+       }
+      ]
+     }
+    ]
    }
   ]
  },
@@ -1508,34 +1551,6 @@
    "p": "49/39/29",
    "d": "21 - 22 Dicembre 2026",
    "src": "politeama",
-   "img": ""
-  },
-  {
-   "a": "Alexandra Dovgan",
-   "t": "Stagione GOG",
-   "v": "Teatro Carlo Felice",
-   "u": "https://www.carlofelice.it",
-   "s": "2026-12-21",
-   "e": "2026-12-21",
-   "c": "concerto",
-   "k": "Concerto",
-   "p": "",
-   "d": "21 Dicembre 2026",
-   "src": "gog",
-   "img": ""
-  },
-  {
-   "a": "Concerto di Natale",
-   "t": "",
-   "v": "Teatro Carlo Felice",
-   "u": "https://www.carlofelice.it/spettacolo/concerto-di-natale-4/",
-   "s": "2026-12-23",
-   "e": "2026-12-23",
-   "c": "concerto",
-   "k": "Concerto",
-   "p": "",
-   "d": "23 Dicembre 2026",
-   "src": "carlofelice",
    "img": ""
   },
   {
@@ -2181,6 +2196,20 @@
    "d": "5 Febbraio 2027",
    "src": "manuale",
    "img": ""
+  },
+  {
+   "a": "Col seno di poi",
+   "t": "",
+   "v": "Teatro della Tosse",
+   "u": "https://teatrodellatosse.it/eventi/col-seno-di-poi-27.htm",
+   "s": "2027-02-06",
+   "e": "2027-01-15",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "6 Febbraio - 15 Gennaio 2027",
+   "src": "tosse",
+   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/148.jpg?NC=1769523946"
   },
   {
    "a": "Millemila baci",
@@ -3707,6 +3736,20 @@
    "d": "23 Ottobre 2027",
    "src": "nazionale",
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/602.jpg?NC=188077"
+  },
+  {
+   "a": "Bianco",
+   "t": "Teatro Gustavo Modena",
+   "v": "Teatro Nazionale di Genova",
+   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/bianco.htm",
+   "s": "2027-10-24",
+   "e": "2027-10-24",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "24 Ottobre 2027",
+   "src": "nazionale",
+   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/696.jpg?NC=310742"
   }
  ]
 }
