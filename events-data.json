@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 78,
-   "data": "2026-12-24"
+   "data": "2026-12-25"
   },
   "nazionale": {
    "ok": true,
    "n": 94,
-   "data": "2026-12-24"
+   "data": "2026-12-25"
   },
   "carlofelice": {
    "ok": true,
    "n": 18,
-   "data": "2026-12-24"
+   "data": "2026-12-25"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-24"
+   "data": "2026-12-25"
   }
  },
  "cinema": {
@@ -239,6 +239,53 @@
     "x": "Terzo film del franchise di Benvenuti al Sud",
     "c": [
      {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "00:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "10:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "13:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "14:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "16:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "20:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "22:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
       "n": "The Space Cinema Porto Antico",
       "o": [
        {
@@ -294,53 +341,6 @@
         "l": "IT",
         "f": "",
         "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003799/60500"
-       }
-      ]
-     },
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "00:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "10:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "13:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "14:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "16:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "20:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "22:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      },
@@ -431,6 +431,35 @@
       ]
      },
      {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "11:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "14:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "18:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "21:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
       "n": "Cinema Sivori",
       "o": [
        {
@@ -501,35 +530,6 @@
         "l": "IT",
         "f": "",
         "u": "https://sanpietro.ccgenova.18tickets.it/film/110360/ef262a95-73e6-4ec2-a437-a531a3a005f5#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "11:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "14:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "18:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "21:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      }
@@ -1187,17 +1187,6 @@
     "x": "Una famiglia rumeno-norvegese profondamente religiosa si trasferisce in un remoto villaggio tra i fiordi della Norvegia per ricominciare una nuova vita. Quando la figlia maggiore arriva a scuola con alcuni lividi, la comunità e le autorità ",
     "c": [
      {
-      "n": "Filmclub",
-      "o": [
-       {
-        "h": "21:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://carignano.ccgenova.18tickets.it/film/101945/99fb5fdf-9769-45a1-8b9b-196ce35ee3a3#theater-init"
-       }
-      ]
-     },
-     {
       "n": "Club Amici del Cinema",
       "o": [
        {
@@ -1205,6 +1194,17 @@
         "l": "IT",
         "f": "",
         "u": "http://www.clubamicidelcinema.it/"
+       }
+      ]
+     },
+     {
+      "n": "Filmclub",
+      "o": [
+       {
+        "h": "21:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://carignano.ccgenova.18tickets.it/film/101945/99fb5fdf-9769-45a1-8b9b-196ce35ee3a3#theater-init"
        }
       ]
      }
@@ -1285,17 +1285,6 @@
     "x": "",
     "c": [
      {
-      "n": "Cinema Odeon",
-      "o": [
-       {
-        "h": "21:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/99998/c14e0ee5-7c1c-4d65-9cd2-e3a3f64d5f48#theater-init"
-       }
-      ]
-     },
-     {
       "n": "Cinema San Siro",
       "o": [
        {
@@ -1303,6 +1292,17 @@
         "l": "IT",
         "f": "",
         "u": "https://www.acecliguria.it/?page_id=801"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Odeon",
+      "o": [
+       {
+        "h": "21:15",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/99998/c14e0ee5-7c1c-4d65-9cd2-e3a3f64d5f48#theater-init"
        }
       ]
      }
@@ -1537,20 +1537,6 @@
    "p": "Da 23,00 €",
    "d": "18 Dicembre 2026 - 26 Febbraio 2027",
    "src": "manuale",
-   "img": ""
-  },
-  {
-   "a": "A Christmas Carol Musical",
-   "t": "",
-   "v": "Politeama Genovese",
-   "u": "https://www.politeamagenovese.it",
-   "s": "2026-12-21",
-   "e": "2026-12-22",
-   "c": "teatro",
-   "k": "Spettacolo",
-   "p": "49/39/29",
-   "d": "21 - 22 Dicembre 2026",
-   "src": "politeama",
    "img": ""
   },
   {
@@ -3750,6 +3736,20 @@
    "d": "24 Ottobre 2027",
    "src": "nazionale",
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/696.jpg?NC=310742"
+  },
+  {
+   "a": "Opera in jazz",
+   "t": "Teatro Gustavo Modena",
+   "v": "Teatro Nazionale di Genova",
+   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/opera-in-jazz.htm",
+   "s": "2027-10-25",
+   "e": "2027-10-25",
+   "c": "concerto",
+   "k": "Concerto",
+   "p": "",
+   "d": "25 Ottobre 2027",
+   "src": "nazionale",
+   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/721.jpg?NC=155766"
   }
  ]
 }
