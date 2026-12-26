@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 78,
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   "nazionale": {
    "ok": true,
    "n": 94,
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   "carlofelice": {
    "ok": true,
    "n": 18,
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-25"
+   "data": "2026-12-26"
   }
  },
  "cinema": {
@@ -137,12 +137,6 @@
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
-        "h": "09:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
         "h": "11:00",
         "l": "IT",
         "f": "",
@@ -201,6 +195,12 @@
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "23:55",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      },
@@ -239,61 +239,8 @@
     "x": "Terzo film del franchise di Benvenuti al Sud",
     "c": [
      {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "00:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "10:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "13:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "14:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "16:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "20:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "22:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
       "n": "The Space Cinema Porto Antico",
       "o": [
-       {
-        "h": "00:15",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003799/60479"
-       },
        {
         "h": "10:05",
         "l": "IT",
@@ -345,6 +292,53 @@
       ]
      },
      {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "10:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "13:20",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "14:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "16:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "19:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "20:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "22:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
       "n": "Cinema America",
       "o": [
        {
@@ -387,6 +381,147 @@
     ]
    },
    {
+    "t": "Jumanji: Open World",
+    "g": [
+     "Avventura",
+     "Commedia",
+     "Fantasy"
+    ],
+    "d": 126,
+    "p": "locandine-cinema/jumanji-open-world.jpg",
+    "x": "",
+    "c": [
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "10:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60523"
+       },
+       {
+        "h": "12:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60494"
+       },
+       {
+        "h": "15:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60497"
+       },
+       {
+        "h": "17:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60493"
+       },
+       {
+        "h": "18:25",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60496"
+       },
+       {
+        "h": "21:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60495"
+       }
+      ]
+     },
+     {
+      "n": "UCI Cinemas Fiumara",
+      "o": [
+       {
+        "h": "10:50",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "13:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "14:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "16:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "17:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "18:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "19:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "21:05",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "22:10",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "Cinema San Pietro",
+      "o": [
+       {
+        "h": "15:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://sanpietro.ccgenova.18tickets.it/film/111020/c4e925f3-ccd9-4972-8e72-dfa5d699bc52#theater-init"
+       }
+      ]
+     },
+     {
+      "n": "Cinema Odeon",
+      "o": [
+       {
+        "h": "15:45",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/111020/9efc5d2f-822c-4ad3-a4ee-e5ec7c5aa82b#theater-init"
+       },
+       {
+        "h": "18:30",
+        "l": "IT",
+        "f": "",
+        "u": "https://odeon.ccgenova.18tickets.it/film/111020/bb3819f6-096a-484f-b641-24e525d08983#theater-init"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "t": "Nella gioia e nel dolore",
     "g": [
      "Dramma"
@@ -398,12 +533,6 @@
      {
       "n": "The Space Cinema Porto Antico",
       "o": [
-       {
-        "h": "00:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003592/60480"
-       },
        {
         "h": "11:10",
         "l": "IT",
@@ -580,25 +709,31 @@
       ]
      },
      {
-      "n": "Cinema Corallo",
+      "n": "UCI Cinemas Fiumara",
       "o": [
        {
-        "h": "16:15",
+        "h": "10:40",
         "l": "IT",
         "f": "",
-        "u": "https://corallo.ccgenova.18tickets.it/film/110987/5e2ede04-2674-46e1-9d0b-438f12fd8143#theater-init"
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "18:30",
+        "h": "16:50",
         "l": "IT",
         "f": "",
-        "u": "https://corallo.ccgenova.18tickets.it/film/110987/893ab822-32ed-4205-92a1-2f0d2ade1c93#theater-init"
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        },
        {
-        "h": "21:30",
+        "h": "19:20",
         "l": "IT",
         "f": "",
-        "u": "https://corallo.ccgenova.18tickets.it/film/110987/e91d37db-2e3b-443e-9c33-f9a30d92f33b#theater-init"
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       },
+       {
+        "h": "22:00",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
        }
       ]
      },
@@ -632,37 +767,25 @@
       ]
      },
      {
-      "n": "UCI Cinemas Fiumara",
+      "n": "Cinema Corallo",
       "o": [
        {
-        "h": "00:30",
+        "h": "16:15",
         "l": "IT",
         "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+        "u": "https://corallo.ccgenova.18tickets.it/film/110987/5e2ede04-2674-46e1-9d0b-438f12fd8143#theater-init"
        },
        {
-        "h": "10:40",
+        "h": "18:30",
         "l": "IT",
         "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+        "u": "https://corallo.ccgenova.18tickets.it/film/110987/893ab822-32ed-4205-92a1-2f0d2ade1c93#theater-init"
        },
        {
-        "h": "16:50",
+        "h": "21:30",
         "l": "IT",
         "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "19:20",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "22:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+        "u": "https://corallo.ccgenova.18tickets.it/film/110987/e91d37db-2e3b-443e-9c33-f9a30d92f33b#theater-init"
        }
       ]
      },
@@ -734,12 +857,6 @@
       "n": "UCI Cinemas Fiumara",
       "o": [
        {
-        "h": "09:30",
-        "l": "IT",
-        "f": "IMAX",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
         "h": "13:10",
         "l": "IT",
         "f": "IMAX",
@@ -803,135 +920,6 @@
     ]
    },
    {
-    "t": "Jumanji: Open World",
-    "g": [
-     "Avventura",
-     "Commedia",
-     "Fantasy"
-    ],
-    "d": 126,
-    "p": "locandine-cinema/jumanji-open-world.jpg",
-    "x": "",
-    "c": [
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "10:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60523"
-       },
-       {
-        "h": "12:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60494"
-       },
-       {
-        "h": "15:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60497"
-       },
-       {
-        "h": "17:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60493"
-       },
-       {
-        "h": "18:25",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60496"
-       },
-       {
-        "h": "21:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003605/60495"
-       }
-      ]
-     },
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "10:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "13:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "14:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "17:00",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "18:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "19:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       },
-       {
-        "h": "22:10",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     },
-     {
-      "n": "Cinema Odeon",
-      "o": [
-       {
-        "h": "15:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/111020/9efc5d2f-822c-4ad3-a4ee-e5ec7c5aa82b#theater-init"
-       },
-       {
-        "h": "18:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://odeon.ccgenova.18tickets.it/film/111020/bb3819f6-096a-484f-b641-24e525d08983#theater-init"
-       }
-      ]
-     },
-     {
-      "n": "Cinema San Pietro",
-      "o": [
-       {
-        "h": "15:30",
-        "l": "IT",
-        "f": "",
-        "u": "https://sanpietro.ccgenova.18tickets.it/film/111020/c4e925f3-ccd9-4972-8e72-dfa5d699bc52#theater-init"
-       }
-      ]
-     }
-    ]
-   },
-   {
     "t": "Hexe - Il regno delle streghe",
     "g": [
      "Avventura",
@@ -944,17 +932,6 @@
     "p": "locandine-cinema/hexe-il-regno-delle-streghe.jpg",
     "x": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
     "c": [
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "11:40",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60518"
-       }
-      ]
-     },
      {
       "n": "UCI Cinemas Fiumara",
       "o": [
@@ -969,6 +946,17 @@
         "l": "IT",
         "f": "",
         "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+       }
+      ]
+     },
+     {
+      "n": "The Space Cinema Porto Antico",
+      "o": [
+       {
+        "h": "11:40",
+        "l": "IT",
+        "f": "",
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003604/60518"
        }
       ]
      },
@@ -1239,42 +1227,6 @@
     ]
    },
    {
-    "t": "Il re dei re - La più grande storia mai raccontata",
-    "g": [
-     "Avventura",
-     "Animazione",
-     "Famiglia",
-     "Fantasy"
-    ],
-    "d": 102,
-    "p": "locandine-cinema/il-re-dei-re-la-piu-grande-storia-mai-raccontata.jpg",
-    "x": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata: quella che sembra una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Grazie alla sua vivida immaginazione, Walter si r",
-    "c": [
-     {
-      "n": "The Space Cinema Porto Antico",
-      "o": [
-       {
-        "h": "10:45",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003845/60517"
-       }
-      ]
-     },
-     {
-      "n": "UCI Cinemas Fiumara",
-      "o": [
-       {
-        "h": "09:50",
-        "l": "IT",
-        "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
-       }
-      ]
-     }
-    ]
-   },
-   {
     "t": "Scrooge e gli spiriti del Natale",
     "g": [
      "Fantasy",
@@ -1378,23 +1330,25 @@
     ]
    },
    {
-    "t": "King",
+    "t": "Il re dei re - La più grande storia mai raccontata",
     "g": [
-     "Azione",
-     "Thriller"
+     "Avventura",
+     "Animazione",
+     "Famiglia",
+     "Fantasy"
     ],
-    "d": 197,
-    "p": "locandine-cinema/king.jpg",
-    "x": "",
+    "d": 102,
+    "p": "locandine-cinema/il-re-dei-re-la-piu-grande-storia-mai-raccontata.jpg",
+    "x": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata: quella che sembra una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Grazie alla sua vivida immaginazione, Walter si r",
     "c": [
      {
-      "n": "UCI Cinemas Fiumara",
+      "n": "The Space Cinema Porto Antico",
       "o": [
        {
-        "h": "10:00",
-        "l": "VOS",
+        "h": "10:45",
+        "l": "IT",
         "f": "",
-        "u": "https://www.webtic.it/app/shopping/loadLocal/GE/5107"
+        "u": "https://www.thespacecinema.it/prenotare-il-biglietto/summary/1008/HO00003845/60517"
        }
       ]
      }
@@ -1537,48 +1491,6 @@
    "p": "Da 23,00 €",
    "d": "18 Dicembre 2026 - 26 Febbraio 2027",
    "src": "manuale",
-   "img": ""
-  },
-  {
-   "a": "Free Shots - Swingin&#039; La Claque - (opening: Madame Belleville)",
-   "t": "",
-   "v": "Teatro della Tosse",
-   "u": "https://teatrodellatosse.it/eventi/free-shots-swingin-la-claque-opening-woody-gipsy-band.htm",
-   "s": "2026-12-23",
-   "e": "2026-12-23",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "23 Dicembre 2026",
-   "src": "tosse",
-   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/447.jpg?NC=1796397611"
-  },
-  {
-   "a": "Free Shots - Swingin&#039; La Claque - (opening: Woody Gipsy Band)",
-   "t": "",
-   "v": "Teatro della Tosse",
-   "u": "https://teatrodellatosse.it/eventi/free-shots-swingin-la-claque-opening-woody-gipsy-band.htm",
-   "s": "2026-12-23",
-   "e": "2026-12-23",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "23 Dicembre 2026",
-   "src": "tosse",
-   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/447.jpg?NC=1796397611"
-  },
-  {
-   "a": "Harlem Gospel Choir",
-   "t": "Remembering Whitney & Tina. The music of Whitney Houston & Tina Turner",
-   "v": "Politeama Genovese",
-   "u": "https://www.politeamagenovese.it/2026/07/01/harlem-gospel-choir/",
-   "s": "2026-12-23",
-   "e": "2026-12-23",
-   "c": "concerto",
-   "k": "Concerto",
-   "p": "40/34,50",
-   "d": "23 Dicembre 2026",
-   "src": "politeama",
    "img": ""
   },
   {
@@ -3750,6 +3662,20 @@
    "d": "25 Ottobre 2027",
    "src": "nazionale",
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/721.jpg?NC=155766"
+  },
+  {
+   "a": "Oceano Nox",
+   "t": "Teatro Gustavo Modena",
+   "v": "Teatro Nazionale di Genova",
+   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/tutta-l-acqua-del-mondo.htm",
+   "s": "2027-10-26",
+   "e": "2027-10-26",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "26 Ottobre 2027",
+   "src": "nazionale",
+   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/603.jpg?NC=161300"
   }
  ]
 }
