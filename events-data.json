@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 78,
-   "data": "2026-12-27"
+   "data": "2026-12-29"
   },
   "nazionale": {
    "ok": true,
    "n": 94,
-   "data": "2026-12-28"
+   "data": "2026-12-29"
   },
   "carlofelice": {
    "ok": true,
-   "n": 18,
-   "data": "2026-12-28"
+   "n": 17,
+   "data": "2026-12-29"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-28"
+   "data": "2026-12-29"
   }
  },
  "cinema": {
@@ -1434,34 +1434,6 @@
    "img": ""
   },
   {
-   "a": "Commencer à exister - Circumnavigando Festival",
-   "t": "",
-   "v": "Teatro della Tosse",
-   "u": "https://teatrodellatosse.it/eventi/commencer-exister.htm",
-   "s": "2026-12-26",
-   "e": "2026-12-26",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "26 Dicembre 2026",
-   "src": "tosse",
-   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/434.jpg?NC=1793983093"
-  },
-  {
-   "a": "Il sarto della musica",
-   "t": "",
-   "v": "Teatro Carlo Felice",
-   "u": "https://www.carlofelice.it/spettacolo/il-sarto-della-musica/",
-   "s": "2026-12-28",
-   "e": "2026-12-28",
-   "c": "concerto",
-   "k": "Concerto",
-   "p": "",
-   "d": "28 Dicembre 2026",
-   "src": "carlofelice",
-   "img": ""
-  },
-  {
    "a": "Lento e violento",
    "t": "Sala Mercato",
    "v": "Teatro Nazionale di Genova",
@@ -2095,7 +2067,7 @@
    "a": "Maccio Capatonda",
    "t": "Spettacolo teatrale",
    "v": "Politeama Genovese",
-   "u": "https://www.politeamagenovese.it",
+   "u": "https://www.politeamagenovese.it/2026/07/01/maccio-capatonda/",
    "s": "2027-02-09",
    "e": "2027-02-09",
    "c": "teatro",
