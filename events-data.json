@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 78,
-   "data": "2026-12-30"
+   "data": "2026-12-31"
   },
   "nazionale": {
    "ok": true,
    "n": 94,
-   "data": "2026-12-30"
+   "data": "2026-12-31"
   },
   "carlofelice": {
    "ok": true,
    "n": 17,
-   "data": "2026-12-30"
+   "data": "2026-12-31"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-30"
+   "data": "2026-12-31"
   }
  },
  "cinema": {
@@ -1418,20 +1418,6 @@
    "d": "18 Dicembre 2026 - 26 Febbraio 2027",
    "src": "manuale",
    "img": ""
-  },
-  {
-   "a": "Lento e violento",
-   "t": "Sala Mercato",
-   "v": "Teatro Nazionale di Genova",
-   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/lento-e-violento.htm",
-   "s": "2026-12-28",
-   "e": "2026-12-28",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "28 Dicembre 2026",
-   "src": "nazionale",
-   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/667.jpg?NC=101096"
   },
   {
    "a": "La strana coppia",
@@ -3602,6 +3588,20 @@
    "d": "28 - 31 Ottobre 2027",
    "src": "nazionale",
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/626.jpg?NC=296773"
+  },
+  {
+   "a": "Ave Maria",
+   "t": "Teatro Gustavo Modena",
+   "v": "Teatro Nazionale di Genova",
+   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/ave-maria-42703.htm",
+   "s": "2027-10-31",
+   "e": "2027-10-31",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "31 Ottobre 2027",
+   "src": "nazionale",
+   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/609.jpg?NC=125741"
   }
  ]
 }
