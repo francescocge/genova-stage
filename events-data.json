@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 78,
-   "data": "2026-12-31"
+   "data": "2027-01-01"
   },
   "nazionale": {
    "ok": true,
    "n": 94,
-   "data": "2026-12-31"
+   "data": "2027-01-01"
   },
   "carlofelice": {
    "ok": true,
    "n": 17,
-   "data": "2026-12-31"
+   "data": "2027-01-01"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2026-12-31"
+   "data": "2027-01-01"
   }
  },
  "cinema": {
@@ -1432,20 +1432,6 @@
    "d": "29 Dicembre 2026 - 6 Gennaio 2027",
    "src": "nazionale",
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/657.jpg?NC=162564"
-  },
-  {
-   "a": "Seuil - Circumnavigando Festival",
-   "t": "",
-   "v": "Teatro della Tosse",
-   "u": "https://teatrodellatosse.it/eventi/seuil.htm",
-   "s": "2026-12-29",
-   "e": "2026-12-29",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "29 Dicembre 2026",
-   "src": "tosse",
-   "img": "https://teatrodellatosse.it/repository/eventi/horizontal/433.jpg?NC=1793982612"
   },
   {
    "a": "Le Dieu du carnage",
@@ -3602,6 +3588,20 @@
    "d": "31 Ottobre 2027",
    "src": "nazionale",
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/609.jpg?NC=125741"
+  },
+  {
+   "a": "Crossroad",
+   "t": "Teatro Gustavo Modena",
+   "v": "Teatro Nazionale di Genova",
+   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/crossroad-jazz-rito-e-memoria.htm",
+   "s": "2027-11-01",
+   "e": "2027-11-01",
+   "c": "teatro",
+   "k": "Teatro",
+   "p": "",
+   "d": "1 Novembre 2027",
+   "src": "nazionale",
+   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/723.jpg?NC=174022"
   }
  ]
 }
