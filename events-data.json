@@ -5,22 +5,22 @@
   "politeama": {
    "ok": true,
    "n": 78,
-   "data": "2027-01-01"
+   "data": "2027-01-02"
   },
   "nazionale": {
    "ok": true,
    "n": 94,
-   "data": "2027-01-01"
+   "data": "2027-01-02"
   },
   "carlofelice": {
    "ok": true,
-   "n": 17,
-   "data": "2027-01-01"
+   "n": 16,
+   "data": "2027-01-02"
   },
   "tosse": {
    "ok": true,
    "n": 6,
-   "data": "2027-01-01"
+   "data": "2027-01-02"
   }
  },
  "cinema": {
@@ -1448,20 +1448,6 @@
    "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/673.jpg?NC=219776"
   },
   {
-   "a": "Sweet Molotov",
-   "t": "Sala Mercato",
-   "v": "Teatro Nazionale di Genova",
-   "u": "https://www.teatronazionalegenova.it/eventi/2026-2027/sweet-molotov.htm",
-   "s": "2026-12-30",
-   "e": "2026-12-30",
-   "c": "teatro",
-   "k": "Teatro",
-   "p": "",
-   "d": "30 Dicembre 2026",
-   "src": "nazionale",
-   "img": "https://www.teatronazionalegenova.it/repository/eventi/horizontal/666.jpg?NC=134770"
-  },
-  {
    "a": "Maurizio Lastrico",
    "t": "Ho fatto bene a venire",
    "v": "Politeama Genovese",
@@ -1473,20 +1459,6 @@
    "p": "40/34,50",
    "d": "31 Dicembre 2026",
    "src": "politeama",
-   "img": ""
-  },
-  {
-   "a": "Gran Concerto di capodanno",
-   "t": "",
-   "v": "Teatro Carlo Felice",
-   "u": "https://www.carlofelice.it/spettacolo/grand-concerto-di-capodanno/",
-   "s": "2027-01-01",
-   "e": "2027-01-01",
-   "c": "concerto",
-   "k": "Concerto",
-   "p": "",
-   "d": "1 Gennaio 2027",
-   "src": "carlofelice",
    "img": ""
   },
   {
